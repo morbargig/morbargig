@@ -18,8 +18,11 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 ### 🧰 Core development stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,angular,react,nodejs,nestjs,docker,aws&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" title="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" width="256" height="32" />
-  <img src="https://skillicons.dev/icons?i=ts,angular,react,nodejs,nestjs,docker,aws&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" title="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" width="256" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,angular,react,nodejs,nestjs,docker,aws&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,angular,react,nodejs,nestjs,docker,aws&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,angular,react,nodejs,nestjs,docker,aws&amp;perline=7&amp;theme=light" alt="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" title="TypeScript, Angular, React, Node.js, NestJS, Docker, AWS" width="256" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://nx.dev/"><img alt="Nx" src="https://img.shields.io/badge/Nx-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=nx&amp;logoColor=8FB4FF" height="32" /></a>
@@ -43,8 +46,11 @@ I use AI tools as part of my development workflow and am growing my prompt engin
 ### 🚀 CI/CD & DevOps
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=gitlab,kubernetes,docker,jenkins,terraform,git,githubactions&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" title="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" width="256" height="32" />
-  <img src="https://skillicons.dev/icons?i=gitlab,kubernetes,docker,jenkins,terraform,git,githubactions&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" title="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" width="256" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gitlab,kubernetes,docker,jenkins,terraform,git,githubactions&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gitlab,kubernetes,docker,jenkins,terraform,git,githubactions&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=gitlab,kubernetes,docker,jenkins,terraform,git,githubactions&amp;perline=7&amp;theme=light" alt="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" title="CI/CD, Kubernetes, Docker Compose, Jenkins, Terraform, GitOps, GitHub Actions" width="256" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://argo-cd.readthedocs.io/"><img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=argo&amp;logoColor=EF7B4D" height="32" /></a>
@@ -61,8 +67,11 @@ I use AI tools as part of my development workflow and am growing my prompt engin
 ### 🌐 Frontend
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,materialui,tailwind&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Vue.js, Nuxt, Material UI, Tailwind CSS" title="Vue.js, Nuxt, Material UI, Tailwind CSS" width="144" height="32" />
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,materialui,tailwind&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Vue.js, Nuxt, Material UI, Tailwind CSS" title="Vue.js, Nuxt, Material UI, Tailwind CSS" width="144" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,materialui,tailwind&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,materialui,tailwind&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=vue,nuxtjs,materialui,tailwind&amp;perline=7&amp;theme=light" alt="Vue.js, Nuxt, Material UI, Tailwind CSS" title="Vue.js, Nuxt, Material UI, Tailwind CSS" width="144" height="32" />
+  </picture>
 </p>
 
 ### ⚙️ Backend
@@ -70,8 +79,11 @@ I use AI tools as part of my development workflow and am growing my prompt engin
 APIs and services built with REST, GraphQL, and serverless functions, with clear documentation for the people using them.
 
   <p align="left">
-  <img src="https://skillicons.dev/icons?i=express,dotnet,graphql&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Express, .NET, GraphQL" title="Express, .NET, GraphQL" width="107" height="32" />
-  <img src="https://skillicons.dev/icons?i=express,dotnet,graphql&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Express, .NET, GraphQL" title="Express, .NET, GraphQL" width="107" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,dotnet,graphql&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express,dotnet,graphql&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=express,dotnet,graphql&amp;perline=7&amp;theme=light" alt="Express, .NET, GraphQL" title="Express, .NET, GraphQL" width="107" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyAgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0iI0ZGOTkwMCI%2BPHRpdGxlPkFXUyBMYW1iZGE8L3RpdGxlPjxwYXRoIGQ9Ik00Ljk4NTUgMGMtLjI5NDEuMDAzMS0uNTMzNS4yNDY2LS41MzQuNTQ4Mkw0LjQ0NiA1LjQ1NmMwIC4xNDUxLjA2LjI4MzUuMTU5LjM4OTFhLjUzMjIuNTMyMiAwIDAgMCAuMzgwNi4xNTYyaDMuNDI4Mmw4LjE5NyAxNy42ODA1YS41MzY1LjUzNjUgMCAwIDAgLjQ4ODUuMzE4MWg1LjgxMWMuMjk2OSAwIC41NDI2LS4yNDQ4LjU0MjYtLjU0ODJWMTguNTQ0YzAtLjMwMzUtLjIzOTItLjU0ODItLjU0MjUtLjU0ODJoLTIuMDEzOEwxMi43Mzk0LjMxNTNDMTIuNjQ3LjEyNCAxMi40NTY0IDAgMTIuMjQ1MiAwaC03LjI1NFptLjUzOTcgMS4wOTA3aDYuMzY3OGw4LjE2IDE3LjY4MDRhLjUzNjUuNTM2NSAwIDAgMCAuNDg4NS4zMTgxaDEuODE3OHYzLjgxNzNIMTcuNDM3TDkuMjQwMiA1LjIyNmEuNTM2LjUzNiAwIDAgMC0uNDg4NS0uMzE4SDUuNTIyM1ptMi4wMTM3IDguMjM2NmMtLjIwOTguMDAxMS0uMzkzNy4xMTkzLS40ODU3LjMwOTZMLjYwMDIgMjMuMjEzM2EuNTUwNi41NTA2IDAgMCAwIC4wMzEzLjUyODIuNTMzNC41MzM0IDAgMCAwIC40NTQ0LjI1aDYuMTY5YS41NDY4LjU0NjggMCAwIDAgLjQ5Ny0uMzA5NmwzLjM4LTcuMTY2YS41NDA1LjU0MDUgMCAwIDAtLjAwMjktLjQ2ODZMOC4wMzYgOS42MzdhLjU0NjguNTQ2OCAwIDAgMC0uNDk0Mi0uMzA5NlptLjAwNTcgMS44MDM2IDIuNDg4IDUuMTUyMi0zLjEyMTQgNi42MjA2SDEuOTQ2NVoiLz48L3N2Zz4%3D&amp;logoSize=auto" height="32" /></a>
@@ -82,8 +94,11 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
 ### 💻 Operating systems
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Linux, Ubuntu, macOS, Windows" title="Linux, Ubuntu, macOS, Windows" width="144" height="32" />
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Linux, Ubuntu, macOS, Windows" title="Linux, Ubuntu, macOS, Windows" width="144" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=linux,ubuntu,apple,windows&amp;perline=7&amp;theme=light" alt="Linux, Ubuntu, macOS, Windows" title="Linux, Ubuntu, macOS, Windows" width="144" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://learn.microsoft.com/windows/wsl/"><img alt="WSL" src="assets/badges/wsl.svg" height="32" /></a>
@@ -96,8 +111,11 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
 ### ⌨️ Languages
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,py,html,css,cs,php,bash,powershell,java,c&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" title="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" width="256" height="69" />
-  <img src="https://skillicons.dev/icons?i=js,py,html,css,cs,php,bash,powershell,java,c&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" title="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" width="256" height="69" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,html,css,cs,php,bash,powershell,java,c&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,py,html,css,cs,php,bash,powershell,java,c&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=js,py,html,css,cs,php,bash,powershell,java,c&amp;perline=7&amp;theme=light" alt="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" title="JavaScript, Python, HTML5, CSS3, C#, PHP, Bash, PowerShell, Java, C" width="256" height="69" />
+  </picture>
 </p>
 
 ### ☁️ Cloud platforms
@@ -105,8 +123,11 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
 Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined with AWS CDK.
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=gcp,azure&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Google Cloud, Azure" title="Google Cloud, Azure" width="69" height="32" />
-  <img src="https://skillicons.dev/icons?i=gcp,azure&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Google Cloud, Azure" title="Google Cloud, Azure" width="69" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp,azure&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gcp,azure&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=gcp,azure&amp;perline=7&amp;theme=light" alt="Google Cloud, Azure" title="Google Cloud, Azure" width="69" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://aws.amazon.com/appsync/"><img alt="AWS AppSync" src="assets/badges/aws-appsync.svg" height="32" /></a>
@@ -117,8 +138,11 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 ### 📈 Monitoring
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=grafana,elasticsearch&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Grafana, Elastic" title="Grafana, Elastic" width="69" height="32" />
-  <img src="https://skillicons.dev/icons?i=grafana,elasticsearch&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Grafana, Elastic" title="Grafana, Elastic" width="69" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=grafana,elasticsearch&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=grafana,elasticsearch&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=grafana,elasticsearch&amp;perline=7&amp;theme=light" alt="Grafana, Elastic" title="Grafana, Elastic" width="69" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://www.datadoghq.com/"><img alt="Datadog" src="https://img.shields.io/badge/Datadog-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=datadog&amp;logoColor=A880E8" height="32" /></a>
@@ -127,15 +151,21 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 ### 🗄️ Databases
 
  <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,dynamodb&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" title="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" width="181" height="32" />
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,dynamodb&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" title="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" width="181" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,dynamodb&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,dynamodb&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,dynamodb&amp;perline=7&amp;theme=light" alt="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" title="PostgreSQL, MongoDB, MySQL, Firebase, DynamoDB" width="181" height="32" />
+  </picture>
 </p>
 
 ### 📱 Mobile
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="React Native" title="React Native" width="32" height="32" />
-  <img src="https://skillicons.dev/icons?i=react&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="React Native" title="React Native" width="32" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=react&amp;perline=7&amp;theme=light" alt="React Native" title="React Native" width="32" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://expo.dev/"><img alt="Expo" src="https://img.shields.io/badge/Expo-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=expo&amp;logoColor=E6EDF3" height="32" /></a>
@@ -146,8 +176,11 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 Tests, linting, Prettier formatting, and build tools that keep feedback fast and code consistent.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=jest,vitest,vite,webpack&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="Jest, Vitest, Vite, Webpack" title="Jest, Vitest, Vite, Webpack" width="144" height="32" />
-  <img src="https://skillicons.dev/icons?i=jest,vitest,vite,webpack&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="Jest, Vitest, Vite, Webpack" title="Jest, Vitest, Vite, Webpack" width="144" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=jest,vitest,vite,webpack&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=jest,vitest,vite,webpack&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=jest,vitest,vite,webpack&amp;perline=7&amp;theme=light" alt="Jest, Vitest, Vite, Webpack" title="Jest, Vitest, Vite, Webpack" width="144" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://eslint.org/"><img alt="ESLint" src="https://img.shields.io/badge/ESLint-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=eslint&amp;logoColor=A78BFA" height="32" /></a>
@@ -158,8 +191,11 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
 ### 🧑‍💻 IDEs & editors
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm,webstorm&amp;perline=7&amp;theme=dark#gh-dark-mode-only" alt="VS Code, PyCharm, WebStorm" title="VS Code, PyCharm, WebStorm" width="107" height="32" />
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm,webstorm&amp;perline=7&amp;theme=light#gh-light-mode-only" alt="VS Code, PyCharm, WebStorm" title="VS Code, PyCharm, WebStorm" width="107" height="32" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,pycharm,webstorm&amp;perline=7&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,pycharm,webstorm&amp;perline=7&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=vscode,pycharm,webstorm&amp;perline=7&amp;theme=light" alt="VS Code, PyCharm, WebStorm" title="VS Code, PyCharm, WebStorm" width="107" height="32" />
+  </picture>
 </p>
 <p align="left">
   <a href="https://www.jetbrains.com/"><img alt="JetBrains" src="https://img.shields.io/badge/JetBrains-161B22?style=for-the-badge&amp;logoSize=auto&amp;logo=jetbrains&amp;logoColor=FF66A8" height="32" /></a>
