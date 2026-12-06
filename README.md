@@ -57,16 +57,14 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 <img src="https://visitor-badge.laobi.icu/badge?page_id=morbargig.morbargig" alt="visitor badge"/>
 </p>
 
-### 🛠️ A few things I've worked on
+### 🛠️ What I bring to a team
 
-| Project | My contribution |
-| --- | --- |
-| **Phoenix Agent & Customer Portals** | Full-stack architecture, tech leadership, Nx, microservices, and delivery workflows. |
-| **Phoenix Marketing** | Performance, SEO, lazy loading, and automated code quality checks. |
-| **We Share It** | Full-stack development and frontend leadership for a car rental platform. |
-| **Tnuva — White Chef** | Frontend development for a community recipe website. |
-
-**Side quests:** [iAgent — chatbot template](https://github.com/morbargig/iAgent) · [Angular CV](https://github.com/morbargig/Angular-CV)
+* **Full-stack development:** I build user interfaces, backend services, and data flows, taking features from an idea through to production.
+* **Architecture & modernization:** I break complex systems into manageable parts using shared libraries, monorepos, microservices, and micro-frontends.
+* **Technical leadership:** I review code, guide technical decisions, and help developers work together with clear standards and documentation.
+* **DevOps & delivery:** I connect development and infrastructure teams, automate builds and deployments, and keep environments consistent.
+* **Performance & quality:** I improve loading speed and SEO, move heavy code out of the critical path, and catch issues early with automated checks.
+* **Mentoring & automation:** I make complex concepts easier to understand and build bots that give people their time back. 🤖
 
 ### 🚀 CI/CD & DevOps
 
