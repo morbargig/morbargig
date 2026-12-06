@@ -218,6 +218,17 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
 </tr>
 </table>
 
+### 🧑‍💻 IDEs & editors
+
+<table>
+<tr>
+<td align="center" width="90"><a href="https://code.visualstudio.com/"><img alt="VS Code" title="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vscode/vscode-original.svg" width="40" height="40" /></a><br /><sub><b>VS Code</b></sub></td>
+<td align="center" width="90"><a href="https://www.jetbrains.com/"><img alt="JetBrains" title="JetBrains" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jetbrains/jetbrains-original.svg" width="40" height="40" /></a><br /><sub><b>JetBrains</b></sub></td>
+<td align="center" width="90"><a href="https://www.jetbrains.com/pycharm/"><img alt="PyCharm" title="PyCharm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pycharm/pycharm-original.svg" width="40" height="40" /></a><br /><sub><b>PyCharm</b></sub></td>
+<td align="center" width="90"><a href="https://www.jetbrains.com/webstorm/"><img alt="WebStorm" title="WebStorm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/webstorm/webstorm-original.svg" width="40" height="40" /></a><br /><sub><b>WebStorm</b></sub></td>
+</tr>
+</table>
+
 ### 🤝 Collaboration & documentation
 
 <table>
