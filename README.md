@@ -77,6 +77,12 @@ I use AI tools as part of my development workflow and am growing my prompt engin
   <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-161B22?style=flat-square&amp;logo=azuredevops&amp;logoColor=0078D7" height="32" /></a>
 </p>
 
+<p align="left">
+  <a href="https://fluxcd.io/"><img alt="FluxCD" src="assets/badges/fluxcd.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://jfrog.com/artifactory/"><img alt="Artifactory" src="assets/badges/artifactory.svg" height="32" /></a>
+</p>
+
 ### 🌐 Frontend
 
  <p align="left">
@@ -118,6 +124,14 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   <a href="https://www.microsoft.com/"><img alt="Windows" src="https://img.shields.io/badge/Windows-161B22?style=flat-square&amp;logo=windows&amp;logoColor=54AEFF" height="32" /></a>
 </p>
 
+<p align="left">
+  <a href="https://learn.microsoft.com/windows/wsl/"><img alt="WSL" src="assets/badges/wsl.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://www.vmware.com/"><img alt="VMware" src="assets/badges/vmware.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://learn.microsoft.com/windows-server/virtualization/hyper-v/"><img alt="Hyper-V" src="assets/badges/hyper-v.svg" height="32" /></a>
+</p>
+
 ### ⌨️ Languages
 
  <p align="left">
@@ -150,6 +164,14 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 
  <p align="left">
   <a href="https://cloud.google.com/"><img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-161B22?style=flat-square&amp;logo=googlecloud&amp;logoColor=4285F4" height="32" /></a>
+</p>
+
+<p align="left">
+  <a href="https://azure.microsoft.com/"><img alt="Azure" src="assets/badges/azure.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://aws.amazon.com/appsync/"><img alt="AWS AppSync" src="assets/badges/aws-appsync.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://aws.amazon.com/cdk/"><img alt="AWS CDK" src="assets/badges/aws-cdk.svg" height="32" /></a>
 </p>
 
 ### 📈 Monitoring
@@ -202,6 +224,10 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
   <a href="https://webpack.js.org/"><img alt="Webpack" src="https://img.shields.io/badge/Webpack-161B22?style=flat-square&amp;logo=webpack&amp;logoColor=8DD6F9" height="32" /></a>
 </p>
 
+<p align="left">
+  <a href="https://prettier.io/"><img alt="Prettier" src="assets/badges/prettier.svg" height="32" /></a>
+</p>
+
 ### 🧑‍💻 IDEs & editors
 
 <p align="left">
@@ -222,7 +248,6 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
   <a href="https://www.atlassian.com/software/confluence"><img alt="Confluence" src="https://img.shields.io/badge/Confluence-161B22?style=flat-square&amp;logo=confluence&amp;logoColor=4C9AFF" height="32" /></a>
 </p>
 
-Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V.
 
 </details>
 
