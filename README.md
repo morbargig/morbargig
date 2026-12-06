@@ -16,12 +16,13 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 <details open>
   <summary>A little more about me 🤓</summary>
   <br>
+
 * 🎓   Languages I've worked with: JavaScript, TypeScript, Python, Bash, Java, C, PowerShell, CMD, and PHP. <br>
 * 🌐   Building web apps with React, Vue, and Angular; backends with Node.js, NestJS, and .NET. <br>
 * 📙   Data experience: MongoDB, SQL, MySQL, and Firebase (Realtime Database, Storage); browser storage with localStorage. <br> 
 * 💻   Tools I've worked with: Docker (Compose), Kubernetes, WSL, VMware, Hyper-V, Jenkins, Artifactory, Terraform, FluxCD, ArgoCD, GitHub Actions, Azure, AWS, and GCP. <br>
 
- ### Badges :
+ ### 🎓 Badges & training
 <p align="center">
 <a target="_blank" href= "https://www.credly.com/badges/3057b2d2-9f05-45e4-b630-79e42c0407f8?source=linked_in_profile"><img src="https://user-images.githubusercontent.com/51287453/182693001-f2030be9-34e8-4764-8cee-91656785e2cf.png" height="100" width="100"/></a>
 <a target="_blank" href= "https://www.youracclaim.com/badges/c00a5e80-f06a-4ba0-b7c3-7a6c07be0abc/linked_in_profile"><img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MCSA.png" height="100" width="100"/></a>
@@ -32,23 +33,28 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   <a target="_blank" href= "https://drive.google.com/file/d/1xwXPRGjkPcbVYjtik8-QOlEBMfIKXgI1/view?usp=sharing"><img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/8200.png" height="100" width="100"/></a>  <a target="_blank" href= "https://drive.google.com/file/d/1thrp2bcNtWselDykjPi6ARqxmrFKP8_t/view?usp=sharing"><img src="https://user-images.githubusercontent.com/51287453/182691716-f1a4310b-3f33-4521-918e-249edc50ade1.png" height="100" width="100"/></a>
 </p>
 
+### 📊 GitHub activity
+
 <p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=morbargig&hide_langs_below=1&theme=default&line_height=27&layout=compact" height="200" width="400" />
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=morbargig&show_icons=true&count_private=true&include_all_commits=true&line_height=31.5" alt="Mor's GitHub Stats" height="200" width="400" />
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=morbargig&column=7" alt="Mor's GitHub Trophies" width="800" />
+  <a href="https://github.com/morbargig?tab=repositories"><strong>📦 Explore my repositories</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/morbargig"><strong>⚡ Contributions & activity</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/morbargig?tab=stars"><strong>⭐ Things I find interesting</strong></a>
 </p>
 
 </details>
   
 <hr>
 <p align="center">
-  <i>Take a look at my repositories and let's get in touch!</i>
+  <i>Take a look at my repositories and let's build something useful!</i>
+</p>
 
 <p align="center">
 <a href= "https://api.whatsapp.com/send?l=en&phone=972528612379&text=Can%20we%20set%20an%20appointment?%20"><img src="https://img.icons8.com/material-sharp/24/000000/whatsapp.png"/></a>
 <a href= "https://www.linkedin.com/in/mor-bargig/"><img src="https://img.icons8.com/material-rounded/24/000000/linkedin.png"/></a>
 <a href= "https://twitter.com/bargigmor"><img src="https://img.icons8.com/material-sharp/24/000000/twitter.png"/></a>
-<a href= "https://mor-bargig-cv.herokuapp.com"><img src="https://img.icons8.com/material-sharp/24/000000/parse-from-clipboard.png"/></a>
+<a href= "https://morbargig.github.io/Angular-CV"><img src="https://img.icons8.com/material-sharp/24/000000/parse-from-clipboard.png"/></a>
 </p>
 
 
@@ -56,9 +62,18 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 <img src="https://visitor-badge.laobi.icu/badge?page_id=morbargig.morbargig" alt="visitor badge"/>       
 </p>
 
+### 🛠️ A few things I've worked on
 
+| Project | My contribution |
+| --- | --- |
+| **Phoenix Agent & Customer Portals** | Full-stack architecture, tech leadership, Nx, microservices, and delivery workflows. |
+| **Phoenix Marketing** | Performance, SEO, lazy loading, and automated code quality checks. |
+| **We Share It** | Full-stack development and frontend leadership for a car rental platform. |
+| **Tnuva — White Chef** | Frontend development for a community recipe website. |
 
- ### CI - CD
+**Side quests:** [iAgent — chatbot template](https://github.com/morbargig/iAgent) · [Angular CV](https://github.com/morbargig/Angular-CV)
+
+### 🚀 CI/CD & DevOps
 
  <p float="left">
   <a href="https://docs.gitlab.com/ee/ci/" target="_blank" >
@@ -90,7 +105,8 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   </a>
  </p>
 
- ### Fronts
+### 🌐 Frontend
+
  <p float="left">
   <a href="https://reactjs.org/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/React.png" height="70" />
@@ -98,19 +114,21 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   <a href="https://vuejs.org/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Vue.js.png" height="70" />
   </a>
-    <a href="https://vuejs.org/" target="_blank" >
+    <a href="https://angular.dev/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/angular.png" height="70" />
   </a>
   </p>
 
-  ### Mono Repo
+### 📦 Monorepos
+
    <p float="left">
-  <a href="https://nodejs.org/" target="_blank" >
+  <a href="https://nx.dev/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/nx.png" height="70" />
   </a>
   </p>
 
-  ### Back
+### ⚙️ Backend
+
   <p float="left">
     <a href="https://nodejs.org/" target="_blank" >
       <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Node.js.png" height="70" />
@@ -124,13 +142,12 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
     <a href="https://dotnet.microsoft.com/" target="_blank" >
       <img src="https://user-images.githubusercontent.com/51287453/182686356-2e44a02d-a79c-4b29-a5fa-70195e9305de.png" height="70" />
     </a>
-  </a>
     <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" target="_blank" >
     <img src="https://user-images.githubusercontent.com/51287453/182688724-a4c00646-116e-4a30-8f64-ce8ac68d46de.png" height="80" />
   </a>
   </p>
 
- ### OSs
+### 💻 Operating systems
 
  <p float="left">
    <a href="https://www.linux.org/" target="_blank" >
@@ -146,18 +163,17 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/windows.png" height="70" />
   </a>
   </p>
-  
 
- ### Languages
+### ⌨️ Languages
 
  <p float="left">
     <a href="https://www.javascript.com/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/js.png" height="70" />
   </a>
-   <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript" target="_blank" >
+   <a href="https://www.typescriptlang.org/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/TypeScript.png" height="70" />
   </a>
-    <a href="https://www.javascript.com/" target="_blank" >
+    <a href="https://www.python.org/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/python.png" height="70" />
   </a>
    <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript" target="_blank" >
@@ -168,8 +184,8 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   </a>
 </p>
 
-### CSPs
-  
+### ☁️ Cloud platforms
+
  <p float="left">
   <a href="https://aws.amazon.com/" target="_blank" >
     <img src="https://user-images.githubusercontent.com/51287453/182684947-3151d9bd-f713-43ad-a2cb-0b57b958fa4f.png" height="75" />
@@ -178,9 +194,9 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/gcp.png"  height="75" />
   </a>
  </p>
-  
-### Monitoring
-  
+
+### 📈 Monitoring
+
 <p float="left">
   <a href="https://grafana.com/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/grafana.gif" height="60" width="80" />
@@ -190,8 +206,8 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   </a>
 </p>
 
-### Databases
-  
+### 🗄️ Databases
+
  <p float="left">
   <a href="https://www.postgresql.org/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/postgresql.gif" height="80" width="80"/>
@@ -201,7 +217,6 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   </a>
     <a href="https://www.mysql.com/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MySql.png" height="80" />
-  </a>
   </a>
     <a href="https://firebase.google.com/" target="_blank" >
     <img src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/firebase.png" height="80" />
