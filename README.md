@@ -265,7 +265,5 @@ Have something interesting to build, solve, or teach? Say hello.
   &nbsp;
   <a href="https://www.linkedin.com/in/mor-bargig/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="32" /></a>
   &nbsp;
-  <a href="https://twitter.com/bargigmor"><img alt="Follow on X" src="https://img.shields.io/badge/Follow-222222?style=for-the-badge&amp;logo=x&amp;logoColor=white" height="32" /></a>
-  &nbsp;
   <a href="mailto:morbargig@gmail.com"><img alt="Send me an email" src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="32" /></a>
 </p>
