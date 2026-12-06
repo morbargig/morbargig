@@ -218,6 +218,8 @@ Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V
 <details>
 <summary><b>🎓 Certifications & training</b></summary>
 
+<br />
+
 <p align="center">
 <a target="_blank" href="https://www.credly.com/badges/3057b2d2-9f05-45e4-b630-79e42c0407f8?source=linked_in_profile"><img alt="AWS Cloud Practitioner badge" src="https://user-images.githubusercontent.com/51287453/182693001-f2030be9-34e8-4764-8cee-91656785e2cf.png" height="88" width="88"/></a>
 <a target="_blank" href="https://www.youracclaim.com/badges/c00a5e80-f06a-4ba0-b7c3-7a6c07be0abc/linked_in_profile"><img alt="Microsoft MCSA" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MCSA.png" height="88" width="88"/></a>
