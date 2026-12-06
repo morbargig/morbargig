@@ -1,6 +1,6 @@
 # Hello there 👋
 
-![Developer workspace banner](https://github.com/halfrost/halfrost/blob/master/icons/header_.png)
+![Mor Bargig — Full Stack Engineer & Tech Lead](assets/profile-banner.svg)
 
 I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to-end products, platforms, and bots that handle the boring bits. 🌈
 
@@ -20,13 +20,13 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 ### 🎓 Badges & training
 <p align="center">
-<a target="_blank" href="https://www.credly.com/badges/3057b2d2-9f05-45e4-b630-79e42c0407f8?source=linked_in_profile"><img alt="AWS Cloud Practitioner badge" src="https://user-images.githubusercontent.com/51287453/182693001-f2030be9-34e8-4764-8cee-91656785e2cf.png" height="100" width="100"/></a>
-<a target="_blank" href="https://www.youracclaim.com/badges/c00a5e80-f06a-4ba0-b7c3-7a6c07be0abc/linked_in_profile"><img alt="Microsoft MCSA" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MCSA.png" height="100" width="100"/></a>
-<a target="_blank" href="https://drive.google.com/file/d/1pkcClx2aDqbIUsBzxPDHZTCiA8WWlv_9/view"><img alt="Python training" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/pcap.png" height="100" width="100"/></a>
-  <a target="_blank" href="https://drive.google.com/file/d/199HQP_NtajjCiLko58k48mdEdDrZeSQK/view?usp=sharing"><img alt="Elevation full-stack training" src="https://user-images.githubusercontent.com/51287453/182692751-e121401d-b8fc-4ba7-aa33-e215953976e0.png" height="100" width="100"/></a>
+<a target="_blank" href="https://www.credly.com/badges/3057b2d2-9f05-45e4-b630-79e42c0407f8?source=linked_in_profile"><img alt="AWS Cloud Practitioner badge" src="https://user-images.githubusercontent.com/51287453/182693001-f2030be9-34e8-4764-8cee-91656785e2cf.png" height="88" width="88"/></a>
+<a target="_blank" href="https://www.youracclaim.com/badges/c00a5e80-f06a-4ba0-b7c3-7a6c07be0abc/linked_in_profile"><img alt="Microsoft MCSA" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MCSA.png" height="88" width="88"/></a>
+<a target="_blank" href="https://drive.google.com/file/d/1pkcClx2aDqbIUsBzxPDHZTCiA8WWlv_9/view"><img alt="Python training" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/pcap.png" height="88" width="88"/></a>
+  <a target="_blank" href="https://drive.google.com/file/d/199HQP_NtajjCiLko58k48mdEdDrZeSQK/view?usp=sharing"><img alt="Elevation full-stack training" src="https://user-images.githubusercontent.com/51287453/182692751-e121401d-b8fc-4ba7-aa33-e215953976e0.png" height="88" width="88"/></a>
   <a target="_blank" href="https://drive.google.com/file/d/18GyKpU6piWjgX_PbKrolxz2unCOP7_WW/view">
-<img alt="Develeap DevOps training" src="https://user-images.githubusercontent.com/51287453/182692204-bd824c2d-8b57-43a8-80b9-9ffb9aeb9248.png" height="100" width="100"/></a>
-  <a target="_blank" href="https://drive.google.com/file/d/1xwXPRGjkPcbVYjtik8-QOlEBMfIKXgI1/view?usp=sharing"><img alt="8200 training" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/8200.png" height="100" width="100"/></a>  <a target="_blank" href="https://drive.google.com/file/d/1thrp2bcNtWselDykjPi6ARqxmrFKP8_t/view?usp=sharing"><img alt="Professional training badge" src="https://user-images.githubusercontent.com/51287453/182691716-f1a4310b-3f33-4521-918e-249edc50ade1.png" height="100" width="100"/></a>
+<img alt="Develeap DevOps training" src="https://user-images.githubusercontent.com/51287453/182692204-bd824c2d-8b57-43a8-80b9-9ffb9aeb9248.png" height="88" width="88"/></a>
+  <a target="_blank" href="https://drive.google.com/file/d/1xwXPRGjkPcbVYjtik8-QOlEBMfIKXgI1/view?usp=sharing"><img alt="8200 training" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/8200.png" height="88" width="88"/></a>  <a target="_blank" href="https://drive.google.com/file/d/1thrp2bcNtWselDykjPi6ARqxmrFKP8_t/view?usp=sharing"><img alt="Professional training badge" src="https://user-images.githubusercontent.com/51287453/182691716-f1a4310b-3f33-4521-918e-249edc50ade1.png" height="88" width="88"/></a>
 </p>
 
 ### 📊 GitHub activity
@@ -47,10 +47,10 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 </p>
 
 <p align="center">
-<a href="https://api.whatsapp.com/send?l=en&phone=972528612379&text=Can%20we%20set%20an%20appointment?%20"><img alt="whatsapp" src="https://img.icons8.com/material-sharp/24/000000/whatsapp.png"/></a>
-<a href="https://www.linkedin.com/in/mor-bargig/"><img alt="linkedin" src="https://img.icons8.com/material-rounded/24/000000/linkedin.png"/></a>
-<a href="https://twitter.com/bargigmor"><img alt="twitter" src="https://img.icons8.com/material-sharp/24/000000/twitter.png"/></a>
-<a href="https://morbargig.github.io/Angular-CV"><img alt="parse from clipboard" src="https://img.icons8.com/material-sharp/24/000000/parse-from-clipboard.png"/></a>
+<a href="https://api.whatsapp.com/send?l=en&phone=972528612379&text=Can%20we%20set%20an%20appointment?%20"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" height="32" /></a>
+<a href="https://www.linkedin.com/in/mor-bargig/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logoColor=81B9FF" height="32" /></a>
+<a href="https://twitter.com/bargigmor"><img alt="X / Twitter" src="https://img.shields.io/badge/X%20%2F%20Twitter-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" height="32" /></a>
+<a href="https://morbargig.github.io/Angular-CV"><img alt="Resume" src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&amp;logo=readdotcv&amp;logoColor=FFFFFF" height="32" /></a>
 </p>
 
 <p align="center">
@@ -70,43 +70,43 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://docs.gitlab.com/ee/ci/" target="_blank" >
-    <img alt="cicd" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/cicd.gif"  height="65" width="80"/>
+    <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-161B22?style=for-the-badge&amp;logo=gitlab&amp;logoColor=FC6D26" height="32" />
   </a>
   <a href="https://www.docker.com/" target="_blank" >
-    <img alt="docker" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/docker.gif"  height="80" width="80" />
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" height="32" />
   </a>
   <a href="https://kubernetes.io/" target="_blank" >
-    <img alt="k8s" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/k8s.gif"  height="75" width="80"  />
+    <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=326CE5" height="32" />
   </a>
     <a href="https://docs.docker.com/compose/" target="_blank" >
-    <img alt="docker compose" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/docker-compose.png"  height="75" />
+    <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" height="32" />
   </a>
     <a href="https://www.jenkins.io/" target="_blank" >
-    <img alt="Jenkins" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Jenkins.png"  height="75" />
+    <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&amp;logo=jenkins&amp;logoColor=D24939" height="32" />
   </a>
     <a href="https://argo-cd.readthedocs.io/" target="_blank" >
-    <img alt="Argo CD" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Argo-CD.webp"  height="75" />
+    <img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-161B22?style=for-the-badge&amp;logo=argo&amp;logoColor=EF7B4D" height="32" />
   </a>
   <a href="https://www.terraform.io/" target="_blank" >
-    <img alt="terraform" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/terraform.gif" width="120" />
+    <img alt="Terraform" src="https://img.shields.io/badge/Terraform-161B22?style=for-the-badge&amp;logo=terraform&amp;logoColor=844FBA" height="32" />
   </a>
     <a href="https://helm.sh/" target="_blank" >
-    <img alt="helm" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/helm.gif" width="80" height="75" />
+    <img alt="Helm" src="https://img.shields.io/badge/Helm-161B22?style=for-the-badge&amp;logo=helm&amp;logoColor=0F68AD" height="32" />
   </a>
-  <img alt="DevOps tool" src="https://user-images.githubusercontent.com/51287453/182690207-c873abeb-65e2-438b-b370-220c76967df7.png"  height="75" />
+  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" height="32" />
  </p>
 
 ### 🌐 Frontend
 
  <p align="left">
   <a href="https://reactjs.org/" target="_blank" >
-    <img alt="React" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/React.png" height="70" />
+    <img alt="React" src="https://img.shields.io/badge/React-161B22?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" height="32" />
   </a>
   <a href="https://vuejs.org/" target="_blank" >
-    <img alt="Vue.js" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Vue.js.png" height="70" />
+    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-161B22?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=4FC08D" height="32" />
   </a>
     <a href="https://angular.dev/" target="_blank" >
-    <img alt="angular" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/angular.png" height="70" />
+    <img alt="Angular" src="https://img.shields.io/badge/Angular-161B22?style=for-the-badge&amp;logo=angular&amp;logoColor=DD0031" height="32" />
   </a>
   </p>
 
@@ -114,7 +114,7 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
    <p align="left">
   <a href="https://nx.dev/" target="_blank" >
-    <img alt="nx" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/nx.png" height="70" />
+    <img alt="Nx" src="https://img.shields.io/badge/Nx-161B22?style=for-the-badge&amp;logo=nx&amp;logoColor=A0B6FF" height="32" />
   </a>
   </p>
 
@@ -122,19 +122,19 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
   <p align="left">
     <a href="https://nodejs.org/" target="_blank" >
-      <img alt="Node.js" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/Node.js.png" height="70" />
+      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" height="32" />
     </a>
     <a href="https://expressjs.com/" target="_blank" >
-      <img alt="Express" src="https://user-images.githubusercontent.com/51287453/182684545-3f83d970-abd1-4784-8e92-d5cbc4fabff7.png" height="70" />
+      <img alt="Express" src="https://img.shields.io/badge/Express-161B22?style=for-the-badge&amp;logo=express&amp;logoColor=FFFFFF" height="32" />
     </a>
     <a href="https://nestjs.com/" target="_blank" >
-      <img alt="NestJS" src="https://user-images.githubusercontent.com/51287453/182683675-97500816-2b99-45c4-8da0-21a079513d02.png" height="70" />
+      <img alt="NestJS" src="https://img.shields.io/badge/NestJS-161B22?style=for-the-badge&amp;logo=nestjs&amp;logoColor=E0234E" height="32" />
     </a>
     <a href="https://dotnet.microsoft.com/" target="_blank" >
-      <img alt=".NET" src="https://user-images.githubusercontent.com/51287453/182686356-2e44a02d-a79c-4b29-a5fa-70195e9305de.png" height="70" />
+      <img alt=".NET" src="https://img.shields.io/badge/.NET-161B22?style=for-the-badge&amp;logo=dotnet&amp;logoColor=9A77FF" height="32" />
     </a>
     <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" target="_blank" >
-    <img alt="AWS Lambda" src="https://user-images.githubusercontent.com/51287453/182688724-a4c00646-116e-4a30-8f64-ce8ac68d46de.png" height="80" />
+    <img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=for-the-badge&amp;logo=awslambda&amp;logoColor=FF9900" height="32" />
   </a>
   </p>
 
@@ -142,16 +142,16 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
    <a href="https://www.linux.org/" target="_blank" >
-    <img alt="linux" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/linux.png" height="70" />
+    <img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" height="32" />
   </a>
   <a href="https://www.ubuntu.com/" target="_blank" >
-    <img alt="ubuntu" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/ubuntu.gif" width="100" height="70" />
+    <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=E95420" height="32" />
   </a>
   <a href="https://www.apple.com/mac/" target="_blank" >
-    <img alt="mac" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/mac.png" height="70" />
+    <img alt="macOS" src="https://img.shields.io/badge/macOS-161B22?style=for-the-badge&amp;logo=apple&amp;logoColor=FFFFFF" height="32" />
   </a>
   <a href="https://www.microsoft.com/" target="_blank" >
-    <img alt="windows" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/windows.png" height="70" />
+    <img alt="Windows" src="https://img.shields.io/badge/Windows-161B22?style=for-the-badge&amp;logoColor=A1C9FF" height="32" />
   </a>
   </p>
 
@@ -159,19 +159,19 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
     <a href="https://www.javascript.com/" target="_blank" >
-    <img alt="js" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/js.png" height="70" />
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" height="32" />
   </a>
    <a href="https://www.typescriptlang.org/" target="_blank" >
-    <img alt="TypeScript" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/TypeScript.png" height="70" />
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" height="32" />
   </a>
     <a href="https://www.python.org/" target="_blank" >
-    <img alt="python" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/python.png" height="70" />
+    <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&amp;logo=python&amp;logoColor=5DAAE0" height="32" />
   </a>
    <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript" target="_blank" >
-    <img alt="html css js" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/html-css-js.png" height="70" />
+    <img alt="HTML · CSS" src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS-161B22?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" height="32" />
   </a>
    <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" >
-    <img alt="C sharp" src="https://user-images.githubusercontent.com/51287453/182688175-f4c21126-1f90-4567-adbd-9c8e469949b0.png" height="70" />
+    <img alt="C#" src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&amp;logoColor=AD8CFF" height="32" />
   </a>
 </p>
 
@@ -179,10 +179,10 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://aws.amazon.com/" target="_blank" >
-    <img alt="AWS" src="https://user-images.githubusercontent.com/51287453/182684947-3151d9bd-f713-43ad-a2cb-0b57b958fa4f.png" height="75" />
+    <img alt="AWS" src="https://img.shields.io/badge/AWS-161B22?style=for-the-badge&amp;logoColor=FF9900" height="32" />
   </a>
   <a href="https://cloud.google.com/" target="_blank" >
-    <img alt="gcp" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/gcp.png"  height="75" />
+    <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=4285F4" height="32" />
   </a>
  </p>
 
@@ -190,10 +190,10 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 <p align="left">
   <a href="https://grafana.com/" target="_blank" >
-    <img alt="grafana" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/grafana.gif" height="60" width="80" />
+    <img alt="Grafana" src="https://img.shields.io/badge/Grafana-161B22?style=for-the-badge&amp;logo=grafana&amp;logoColor=F46800" height="32" />
   </a>
   <a href="https://www.elastic.co/" target="_blank" >
-    <img alt="Elastic" src="https://user-images.githubusercontent.com/51287453/182686670-45d3adcd-a87a-4c8f-894e-ad8503ee959d.png" height="60" />
+    <img alt="Elastic" src="https://img.shields.io/badge/Elastic-161B22?style=for-the-badge&amp;logo=elastic&amp;logoColor=FEC514" height="32" />
   </a>
 </p>
 
@@ -201,19 +201,19 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://www.postgresql.org/" target="_blank" >
-    <img alt="postgresql" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/postgresql.gif" height="80" width="80"/>
+    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&amp;logo=postgresql&amp;logoColor=70A5CC" height="32" />
   </a>
   <a href="https://www.mongodb.com/" target="_blank" >
-    <img alt="mongo" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/mongo.gif" height="80" width="80"  />
+    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&amp;logo=mongodb&amp;logoColor=47A248" height="32" />
   </a>
     <a href="https://www.mysql.com/" target="_blank" >
-    <img alt="MySql" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MySql.png" height="80" />
+    <img alt="MySQL" src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&amp;logo=mysql&amp;logoColor=69B6DB" height="32" />
   </a>
     <a href="https://firebase.google.com/" target="_blank" >
-    <img alt="firebase" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/firebase.png" height="80" />
+    <img alt="Firebase" src="https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&amp;logo=firebase&amp;logoColor=DD2C00" height="32" />
   </a>
     <a href="https://aws.amazon.com/dynamodb/" target="_blank" >
-    <img alt="DynamoDB" src="https://user-images.githubusercontent.com/51287453/182689762-cf533dfb-de7f-4306-81ed-36b5437c189f.png" height="80" />
+    <img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-161B22?style=for-the-badge&amp;logoColor=75A9FF" height="32" />
   </a>
 </p>
 
