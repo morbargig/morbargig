@@ -7,7 +7,7 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 * 🌐 **Build:** full-stack products, enterprise platforms, and bots.
 * 🚀 **Ship:** cloud infrastructure, CI/CD, and reliable development workflows.
 * 💼 **Own:** the journey from architecture to production, across teams and freelance projects.
-* 💡 **Share:** mentoring, code reviews, and making complex ideas click.
+* 💡 **Teach:** lecturing, mentoring, code reviews, and making complex ideas click.
 * 🎓 **Background:** network administration, full-stack development, and DevOps.
 
 <details open>
@@ -64,7 +64,8 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 * **Technical leadership:** I review code, guide technical decisions, and help developers work together with clear standards and documentation.
 * **DevOps & delivery:** I connect development and infrastructure teams, automate builds and deployments, and keep environments consistent.
 * **Performance & quality:** I improve loading speed and SEO, move heavy code out of the critical path, and catch issues early with automated checks.
-* **Mentoring & automation:** I make complex concepts easier to understand and build bots that give people their time back. 🤖
+* **Lecturing & mentoring:** I teach software development, break complex topics into clear examples, and guide students through practical exercises and projects. I help learners connect theory to code, develop problem-solving skills, and build confidence.
+* **Automation:** I build bots and tools that cut repetitive work and give people their time back. 🤖
 
 ### 🚀 CI/CD & DevOps
 
