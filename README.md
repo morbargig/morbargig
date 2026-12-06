@@ -32,6 +32,20 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 ### 📊 GitHub activity
 
 <p align="center">
+  <a href="https://github.com/morbargig">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=morbargig&amp;theme=github_dark" alt="GitHub contributions over the last year and public profile overview" width="700" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/morbargig">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=morbargig&amp;theme=github_dark" alt="GitHub statistics: stars, commits, pull requests, issues, and repositories contributed to" width="340" />
+  </a>
+  <a href="https://github.com/morbargig?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=morbargig&amp;theme=github_dark" alt="Top languages by public repository count" width="340" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/morbargig?tab=repositories"><strong>📦 Explore my repositories</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/morbargig"><strong>⚡ Contributions & activity</strong></a>
