@@ -6,13 +6,13 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 
 ### 🛠️ What I bring to a team
 
-* **Full-stack development:** I connect user interfaces, APIs, and data to deliver complete features from idea to production.
-* **Architecture & modernization:** I make complex systems easier to develop and maintain with shared libraries, monorepos, microservices, and micro-frontends.
-* **Technical leadership:** I guide technical decisions, review code, and help teams work with clear standards, useful documentation, and shared ownership.
-* **DevOps & delivery:** I bridge development and infrastructure, automate builds and deployments, and keep environments consistent from local development to production.
-* **Performance & quality:** I improve page speed and SEO, load heavy features only when needed, and catch problems early with tests and automated checks.
-* **Lecturing & mentoring:** I turn complex topics into clear examples and practical exercises, helping students connect theory to working code and grow as independent problem-solvers.
-* **Automation:** I build bots and tools that handle repetitive tasks so people can focus on the interesting work. 🤖
+* 🌐 **Full-stack development:** connecting interfaces, APIs, and data—from idea to production.
+* 🧩 **Architecture:** making complex systems easier to build, share, and maintain.
+* 🧭 **Tech leadership:** guiding decisions, reviewing code, and helping teams work together.
+* 🚀 **DevOps:** automating delivery and keeping development and production in sync.
+* ⚡ **Performance & quality:** faster pages, better SEO, and fewer surprises through automated checks.
+* 🎓 **Lecturing & mentoring:** turning tricky topics into practical examples and confident developers.
+* 🤖 **Automation:** letting bots handle repetitive tasks so people can focus on the interesting work.
 
 ### 🧰 Core development stack
 
