@@ -33,7 +33,7 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
   &nbsp;
   <a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" height="32" /></a>
   &nbsp;
-  <a href="https://aws.amazon.com/"><img alt="AWS" src="https://img.shields.io/badge/AWS-161B22?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=FF9900" height="32" /></a>
+  <a href="https://aws.amazon.com/"><img alt="AWS" src="assets/badges/aws.svg" height="32" /></a>
 </p>
 
 <details>
@@ -44,11 +44,11 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 I use AI tools as part of my development workflow and am growing my prompt engineering skills at junior level—writing clear instructions, providing context, and refining prompts as I learn.
 
 <p align="left">
-  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-161B22?style=flat-square&amp;logo=openai&amp;logoColor=74AA9C" height="32" /></a>
+  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="assets/badges/chatgpt.svg" height="32" /></a>
   &nbsp;
-  <a href="https://cursor.com/"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-161B22?style=flat-square&amp;logo=cursor&amp;logoColor=E6EDF3" height="32" /></a>
+  <a href="https://cursor.com/"><img alt="Cursor" src="assets/badges/cursor.svg" height="32" /></a>
   &nbsp;
-  <a href="https://claude.ai/"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-161B22?style=flat-square&amp;logo=claude&amp;logoColor=D97757" height="32" /></a>
+  <a href="https://claude.ai/"><img alt="Claude Code" src="assets/badges/claude-code.svg" height="32" /></a>
 </p>
 
 ### 🚀 CI/CD & DevOps
@@ -74,7 +74,7 @@ I use AI tools as part of my development workflow and am growing my prompt engin
 <p align="left">
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&amp;logo=githubactions&amp;logoColor=2088FF" height="32" /></a>
   &nbsp;
-  <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-161B22?style=flat-square&amp;logo=azuredevops&amp;logoColor=0078D7" height="32" /></a>
+  <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="assets/badges/azure-devops.svg" height="32" /></a>
 </p>
 
 <p align="left">
@@ -104,7 +104,7 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://dotnet.microsoft.com/"><img alt=".NET" src="https://img.shields.io/badge/.NET-161B22?style=flat-square&amp;logo=dotnet&amp;logoColor=A78BFA" height="32" /></a>
   &nbsp;
-  <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=flat-square&amp;logo=awslambda&amp;logoColor=FF9900" height="32" /></a>
+  <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="assets/badges/aws-lambda.svg" height="32" /></a>
   &nbsp;
   <a href="https://graphql.org/"><img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-161B22?style=flat-square&amp;logo=graphql&amp;logoColor=E10098" height="32" /></a>
 </p>
@@ -121,7 +121,7 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://www.apple.com/mac/"><img alt="macOS" src="https://img.shields.io/badge/macOS-161B22?style=flat-square&amp;logo=apple&amp;logoColor=E6EDF3" height="32" /></a>
   &nbsp;
-  <a href="https://www.microsoft.com/"><img alt="Windows" src="https://img.shields.io/badge/Windows-161B22?style=flat-square&amp;logo=windows&amp;logoColor=54AEFF" height="32" /></a>
+  <a href="https://www.microsoft.com/"><img alt="Windows" src="assets/badges/windows.svg" height="32" /></a>
 </p>
 
 <p align="left">
@@ -150,7 +150,7 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-161B22?style=flat-square&amp;logo=gnubash&amp;logoColor=4EAA25" height="32" /></a>
   &nbsp;
-  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square&amp;logo=powershell&amp;logoColor=5391FE" height="32" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="assets/badges/powershell.svg" height="32" /></a>
 </p>
 <p align="left">
   <a href="https://dev.java/"><img alt="Java" src="https://img.shields.io/badge/Java-161B22?style=flat-square&amp;logo=openjdk&amp;logoColor=ED8B00" height="32" /></a>
@@ -196,7 +196,7 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
   <a href="https://firebase.google.com/"><img alt="Firebase" src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&amp;logo=firebase&amp;logoColor=FFCA28" height="32" /></a>
 </p>
 <p align="left">
-  <a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-161B22?style=flat-square&amp;logo=amazondynamodb&amp;logoColor=54AEFF" height="32" /></a>
+  <a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" src="assets/badges/dynamodb.svg" height="32" /></a>
 </p>
 
 ### 📱 Mobile
@@ -231,7 +231,7 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
 ### 🧑‍💻 IDEs & editors
 
 <p align="left">
-  <a href="https://code.visualstudio.com/"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-161B22?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=23A9F2" height="32" /></a>
+  <a href="https://code.visualstudio.com/"><img alt="VS Code" src="assets/badges/vs-code.svg" height="32" /></a>
   &nbsp;
   <a href="https://www.jetbrains.com/"><img alt="JetBrains" src="https://img.shields.io/badge/JetBrains-161B22?style=flat-square&amp;logo=jetbrains&amp;logoColor=FF66A8" height="32" /></a>
   &nbsp;
