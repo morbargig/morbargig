@@ -55,18 +55,6 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer with a DevOps mindset. I
 
 </details>
 
-<hr>
-<p align="center">
-  <i>Explore my work, say hello, and let's build something useful.</i>
-</p>
-
-<p align="center">
-<a href="mailto:morbargig@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" height="32" /></a>
-<a href="https://www.linkedin.com/in/mor-bargig/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logoColor=81B9FF" height="32" /></a>
-<a href="https://twitter.com/bargigmor"><img alt="X / Twitter" src="https://img.shields.io/badge/X%20%2F%20Twitter-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" height="32" /></a>
-<a href="https://morbargig.github.io/Angular-CV"><img alt="Resume" src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&amp;logo=readdotcv&amp;logoColor=FFFFFF" height="32" /></a>
-</p>
-
 <p align="center">
 <img src="https://visitor-badge.laobi.icu/badge?page_id=morbargig.morbargig" alt="visitor badge"/>
 </p>
