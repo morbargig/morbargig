@@ -69,155 +69,105 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 ### 🚀 CI/CD & DevOps
 
- <p align="left">
-  <a href="https://docs.gitlab.com/ee/ci/" target="_blank" >
-    <img alt="CI/CD" title="CI/CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/gitlab/gitlab-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.docker.com/" target="_blank" >
-    <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://kubernetes.io/" target="_blank" >
-    <img alt="Kubernetes" title="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://docs.docker.com/compose/" target="_blank" >
-    <img alt="Docker Compose" title="Docker Compose" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://www.jenkins.io/" target="_blank" >
-    <img alt="Jenkins" title="Jenkins" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jenkins/jenkins-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://argo-cd.readthedocs.io/" target="_blank" >
-    <img alt="Argo CD" title="Argo CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/argocd/argocd-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.terraform.io/" target="_blank" >
-    <img alt="Terraform" title="Terraform" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/terraform/terraform-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://helm.sh/" target="_blank" >
-    <img alt="Helm" title="Helm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/helm/helm-original.svg" width="48" height="48" />
-  </a>
-  <img alt="GitOps" title="GitOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="48" height="48" />
- </p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://docs.gitlab.com/ee/ci/"><img alt="CI/CD" title="CI/CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/gitlab/gitlab-original.svg" width="64" height="64" /></a><br /><sub><b>CI/CD</b></sub></td>
+<td align="center" width="110"><a href="https://www.docker.com/"><img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="64" height="64" /></a><br /><sub><b>Docker</b></sub></td>
+<td align="center" width="110"><a href="https://kubernetes.io/"><img alt="Kubernetes" title="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg" width="64" height="64" /></a><br /><sub><b>Kubernetes</b></sub></td>
+<td align="center" width="110"><a href="https://docs.docker.com/compose/"><img alt="Docker Compose" title="Docker Compose" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="64" height="64" /></a><br /><sub><b>Docker Compose</b></sub></td>
+<td align="center" width="110"><a href="https://www.jenkins.io/"><img alt="Jenkins" title="Jenkins" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jenkins/jenkins-original.svg" width="64" height="64" /></a><br /><sub><b>Jenkins</b></sub></td>
+<td align="center" width="110"><a href="https://argo-cd.readthedocs.io/"><img alt="Argo CD" title="Argo CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/argocd/argocd-original.svg" width="64" height="64" /></a><br /><sub><b>Argo CD</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="110"><a href="https://www.terraform.io/"><img alt="Terraform" title="Terraform" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/terraform/terraform-original.svg" width="64" height="64" /></a><br /><sub><b>Terraform</b></sub></td>
+<td align="center" width="110"><a href="https://helm.sh/"><img alt="Helm" title="Helm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/helm/helm-original.svg" width="64" height="64" /></a><br /><sub><b>Helm</b></sub></td>
+<td align="center" width="110"><img alt="GitOps" title="GitOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="64" height="64" /><br /><sub><b>GitOps</b></sub></td>
+</tr>
+</table>
 
 ### 🌐 Frontend
 
- <p align="left">
-  <a href="https://reactjs.org/" target="_blank" >
-    <img alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://vuejs.org/" target="_blank" >
-    <img alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vuejs/vuejs-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://angular.dev/" target="_blank" >
-    <img alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/angular/angular-original.svg" width="48" height="48" />
-  </a>
-  </p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://reactjs.org/"><img alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" width="64" height="64" /></a><br /><sub><b>React</b></sub></td>
+<td align="center" width="110"><a href="https://vuejs.org/"><img alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vuejs/vuejs-original.svg" width="64" height="64" /></a><br /><sub><b>Vue.js</b></sub></td>
+<td align="center" width="110"><a href="https://angular.dev/"><img alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/angular/angular-original.svg" width="64" height="64" /></a><br /><sub><b>Angular</b></sub></td>
+</tr>
+</table>
 
 ### 📦 Monorepos
 
-   <p align="left">
-  <a href="https://nx.dev/" target="_blank" >
-    <img alt="Nx" src="https://img.shields.io/badge/Nx-161B22?style=for-the-badge&amp;logo=nx&amp;logoColor=A0B6FF" height="32" />
-  </a>
-  </p>
+   <table>
+<tr>
+<td align="center" width="110"><a href="https://nx.dev/"><img alt="Nx" src="assets/icons/nx.svg" width="64" height="64" /></a><br /><sub><b>Nx</b></sub></td>
+</tr>
+</table>
 
 ### ⚙️ Backend
 
-  <p align="left">
-    <a href="https://nodejs.org/" target="_blank" >
-      <img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="48" height="48" />
-    </a>
-    <a href="https://expressjs.com/" target="_blank" >
-      <img alt="Express" src="https://img.shields.io/badge/Express-161B22?style=for-the-badge&amp;logo=express&amp;logoColor=FFFFFF" height="32" />
-    </a>
-    <a href="https://nestjs.com/" target="_blank" >
-      <img alt="NestJS" title="NestJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nestjs/nestjs-original.svg" width="48" height="48" />
-    </a>
-    <a href="https://dotnet.microsoft.com/" target="_blank" >
-      <img alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" />
-    </a>
-    <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" target="_blank" >
-    <img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=for-the-badge&amp;logo=awslambda&amp;logoColor=FF9900" height="32" />
-  </a>
-  </p>
+  <table>
+<tr>
+<td align="center" width="110"><a href="https://nodejs.org/"><img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="64" height="64" /></a><br /><sub><b>Node.js</b></sub></td>
+<td align="center" width="110"><a href="https://expressjs.com/"><img alt="Express" src="assets/icons/express.svg" width="64" height="64" /></a><br /><sub><b>Express</b></sub></td>
+<td align="center" width="110"><a href="https://nestjs.com/"><img alt="NestJS" title="NestJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nestjs/nestjs-original.svg" width="64" height="64" /></a><br /><sub><b>NestJS</b></sub></td>
+<td align="center" width="110"><a href="https://dotnet.microsoft.com/"><img alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg" width="64" height="64" /></a><br /><sub><b>.NET</b></sub></td>
+<td align="center" width="110"><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="https://api.iconify.design/logos/aws-lambda.svg" width="64" height="64" /></a><br /><sub><b>AWS Lambda</b></sub></td>
+</tr>
+</table>
 
 ### 💻 Operating systems
 
- <p align="left">
-   <a href="https://www.linux.org/" target="_blank" >
-    <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.ubuntu.com/" target="_blank" >
-    <img alt="Ubuntu" title="Ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ubuntu/ubuntu-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.apple.com/mac/" target="_blank" >
-    <img alt="macOS" src="https://img.shields.io/badge/macOS-161B22?style=for-the-badge&amp;logo=apple&amp;logoColor=FFFFFF" height="32" />
-  </a>
-  <a href="https://www.microsoft.com/" target="_blank" >
-    <img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/windows11/windows11-original.svg" width="48" height="48" />
-  </a>
-  </p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://www.linux.org/"><img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" width="64" height="64" /></a><br /><sub><b>Linux</b></sub></td>
+<td align="center" width="110"><a href="https://www.ubuntu.com/"><img alt="Ubuntu" title="Ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ubuntu/ubuntu-original.svg" width="64" height="64" /></a><br /><sub><b>Ubuntu</b></sub></td>
+<td align="center" width="110"><a href="https://www.apple.com/mac/"><img alt="macOS" src="assets/icons/macos.svg" width="64" height="64" /></a><br /><sub><b>macOS</b></sub></td>
+<td align="center" width="110"><a href="https://www.microsoft.com/"><img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/windows11/windows11-original.svg" width="64" height="64" /></a><br /><sub><b>Windows</b></sub></td>
+</tr>
+</table>
 
 ### ⌨️ Languages
 
- <p align="left">
-    <a href="https://www.javascript.com/" target="_blank" >
-    <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" width="48" height="48" />
-  </a>
-   <a href="https://www.typescriptlang.org/" target="_blank" >
-    <img alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://www.python.org/" target="_blank" >
-    <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="48" height="48" />
-  </a>
-   <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript" target="_blank" >
-    <img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" width="48" height="48" />
-    <img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" width="48" height="48" />
-  </a>
-   <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" >
-    <img alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/csharp/csharp-original.svg" width="48" height="48" />
-  </a>
-</p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://www.javascript.com/"><img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" width="64" height="64" /></a><br /><sub><b>JavaScript</b></sub></td>
+<td align="center" width="110"><a href="https://www.typescriptlang.org/"><img alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" width="64" height="64" /></a><br /><sub><b>TypeScript</b></sub></td>
+<td align="center" width="110"><a href="https://www.python.org/"><img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="64" height="64" /></a><br /><sub><b>Python</b></sub></td>
+<td align="center" width="110"><a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" width="64" height="64" /></a><br /><sub><b>HTML5</b></sub></td>
+<td align="center" width="110"><a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" width="64" height="64" /></a><br /><sub><b>CSS3</b></sub></td>
+<td align="center" width="110"><a href="https://docs.microsoft.com/en-us/dotnet/csharp/"><img alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/csharp/csharp-original.svg" width="64" height="64" /></a><br /><sub><b>C#</b></sub></td>
+</tr>
+</table>
 
 ### ☁️ Cloud platforms
 
- <p align="left">
-  <a href="https://aws.amazon.com/" target="_blank" >
-    <img alt="AWS" title="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://cloud.google.com/" target="_blank" >
-    <img alt="Google Cloud" title="Google Cloud" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/googlecloud/googlecloud-original.svg" width="48" height="48" />
-  </a>
- </p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://aws.amazon.com/"><img alt="AWS" title="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original.svg" width="64" height="64" /></a><br /><sub><b>AWS</b></sub></td>
+<td align="center" width="110"><a href="https://cloud.google.com/"><img alt="Google Cloud" title="Google Cloud" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/googlecloud/googlecloud-original.svg" width="64" height="64" /></a><br /><sub><b>Google Cloud</b></sub></td>
+</tr>
+</table>
 
 ### 📈 Monitoring
 
-<p align="left">
-  <a href="https://grafana.com/" target="_blank" >
-    <img alt="Grafana" title="Grafana" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/grafana/grafana-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.elastic.co/" target="_blank" >
-    <img alt="Elastic" title="Elastic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/elasticsearch/elasticsearch-original.svg" width="48" height="48" />
-  </a>
-</p>
+<table>
+<tr>
+<td align="center" width="110"><a href="https://grafana.com/"><img alt="Grafana" title="Grafana" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/grafana/grafana-original.svg" width="64" height="64" /></a><br /><sub><b>Grafana</b></sub></td>
+<td align="center" width="110"><a href="https://www.elastic.co/"><img alt="Elastic" title="Elastic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/elasticsearch/elasticsearch-original.svg" width="64" height="64" /></a><br /><sub><b>Elastic</b></sub></td>
+</tr>
+</table>
 
 ### 🗄️ Databases
 
- <p align="left">
-  <a href="https://www.postgresql.org/" target="_blank" >
-    <img alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" width="48" height="48" />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" >
-    <img alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://www.mysql.com/" target="_blank" >
-    <img alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://firebase.google.com/" target="_blank" >
-    <img alt="Firebase" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/firebase/firebase-original.svg" width="48" height="48" />
-  </a>
-    <a href="https://aws.amazon.com/dynamodb/" target="_blank" >
-    <img alt="DynamoDB" title="DynamoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dynamodb/dynamodb-original.svg" width="48" height="48" />
-  </a>
-</p>
+ <table>
+<tr>
+<td align="center" width="110"><a href="https://www.postgresql.org/"><img alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" width="64" height="64" /></a><br /><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="110"><a href="https://www.mongodb.com/"><img alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" width="64" height="64" /></a><br /><sub><b>MongoDB</b></sub></td>
+<td align="center" width="110"><a href="https://www.mysql.com/"><img alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" width="64" height="64" /></a><br /><sub><b>MySQL</b></sub></td>
+<td align="center" width="110"><a href="https://firebase.google.com/"><img alt="Firebase" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/firebase/firebase-original.svg" width="64" height="64" /></a><br /><sub><b>Firebase</b></sub></td>
+<td align="center" width="110"><a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" title="DynamoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dynamodb/dynamodb-original.svg" width="64" height="64" /></a><br /><sub><b>DynamoDB</b></sub></td>
+</tr>
+</table>
 
 ### 📫 How to reach me?
 
