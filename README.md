@@ -17,21 +17,22 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 ### 🧰 Core development stack
 
 <p align="left">
-<a href="https://www.typescriptlang.org/"><img alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" width="32" height="32" align="absmiddle" /> TypeScript</a>
-  &nbsp; &nbsp;
-<a href="https://angular.dev/"><img alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/angular/angular-original.svg" width="32" height="32" align="absmiddle" /> Angular</a>
-  &nbsp; &nbsp;
-<a href="https://reactjs.org/"><img alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" width="32" height="32" align="absmiddle" /> React</a>
-  &nbsp; &nbsp;
-<a href="https://nodejs.org/"><img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="32" height="32" align="absmiddle" /> Node.js</a>
-  &nbsp; &nbsp;
-<a href="https://nestjs.com/"><img alt="NestJS" title="NestJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nestjs/nestjs-original.svg" width="32" height="32" align="absmiddle" /> NestJS</a>
-  &nbsp; &nbsp;
-<a href="https://nx.dev/"><img alt="Nx" src="assets/icons/nx.svg" width="32" height="32" align="absmiddle" /> Nx</a>
-  &nbsp; &nbsp;
-<a href="https://www.docker.com/"><img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="32" height="32" align="absmiddle" /> Docker</a>
-  &nbsp; &nbsp;
-<a href="https://aws.amazon.com/"><img alt="AWS" title="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original.svg" width="32" height="32" align="absmiddle" /> AWS</a>
+  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&amp;logo=typescript&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://angular.dev/"><img alt="Angular" src="https://img.shields.io/badge/Angular-161B22?style=flat-square&amp;logo=angular&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://reactjs.org/"><img alt="React" src="https://img.shields.io/badge/React-161B22?style=flat-square&amp;logo=react&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://nodejs.org/"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://nestjs.com/"><img alt="NestJS" src="https://img.shields.io/badge/NestJS-161B22?style=flat-square&amp;logo=nestjs&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://nx.dev/"><img alt="Nx" src="https://img.shields.io/badge/Nx-161B22?style=flat-square&amp;logo=nx&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat-square&amp;logo=docker&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://aws.amazon.com/"><img alt="AWS" src="https://img.shields.io/badge/AWS-161B22?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" height="28" /></a>
 </p>
 
 <details>
@@ -40,37 +41,39 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 ### 🚀 CI/CD & DevOps
 
  <p align="left">
-  <a href="https://docs.gitlab.com/ee/ci/"><img alt="CI/CD" title="CI/CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/gitlab/gitlab-original.svg" width="32" height="32" align="absmiddle" /> CI/CD</a>
-  &nbsp; &nbsp;
-<a href="https://kubernetes.io/"><img alt="Kubernetes" title="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg" width="32" height="32" align="absmiddle" /> Kubernetes</a>
-  &nbsp; &nbsp;
-<a href="https://docs.docker.com/compose/"><img alt="Docker Compose" title="Docker Compose" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="32" height="32" align="absmiddle" /> Docker Compose</a>
-  &nbsp; &nbsp;
-<a href="https://www.jenkins.io/"><img alt="Jenkins" title="Jenkins" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jenkins/jenkins-original.svg" width="32" height="32" align="absmiddle" /> Jenkins</a>
-  &nbsp; &nbsp;
-<a href="https://argo-cd.readthedocs.io/"><img alt="Argo CD" title="Argo CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/argocd/argocd-original.svg" width="32" height="32" align="absmiddle" /> Argo CD</a>
-  &nbsp; &nbsp;
-<a href="https://www.terraform.io/"><img alt="Terraform" title="Terraform" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/terraform/terraform-original.svg" width="32" height="32" align="absmiddle" /> Terraform</a>
-  &nbsp; &nbsp;
-<a href="https://helm.sh/"><img alt="Helm" title="Helm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/helm/helm-original.svg" width="32" height="32" align="absmiddle" /> Helm</a>
-  &nbsp; &nbsp;
-<img alt="GitOps" title="GitOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="32" height="32" align="absmiddle" /> GitOps
-  &nbsp; &nbsp;
-<a href="https://github.com/features/actions"><img alt="GitHub Actions" title="GitHub Actions" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubactions/githubactions-original.svg" width="32" height="32" align="absmiddle" /> GitHub Actions</a>
-  &nbsp; &nbsp;
-<a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" title="Azure DevOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/azuredevops/azuredevops-original.svg" width="32" height="32" align="absmiddle" /> Azure DevOps</a>
+  <a href="https://docs.gitlab.com/ee/ci/"><img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-161B22?style=flat-square&amp;logo=gitlab&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://kubernetes.io/"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://docs.docker.com/compose/"><img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-161B22?style=flat-square&amp;logo=docker&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.jenkins.io/"><img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-161B22?style=flat-square&amp;logo=jenkins&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://argo-cd.readthedocs.io/"><img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-161B22?style=flat-square&amp;logo=argo&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.terraform.io/"><img alt="Terraform" src="https://img.shields.io/badge/Terraform-161B22?style=flat-square&amp;logo=terraform&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://helm.sh/"><img alt="Helm" src="https://img.shields.io/badge/Helm-161B22?style=flat-square&amp;logo=helm&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-161B22?style=flat-square&amp;logo=git&amp;logoColor=white" height="28" />
+</p>
+<p align="left">
+  <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&amp;logo=githubactions&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-161B22?style=flat-square&amp;logo=azuredevops&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 🌐 Frontend
 
  <p align="left">
-<a href="https://vuejs.org/"><img alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vuejs/vuejs-original.svg" width="32" height="32" align="absmiddle" /> Vue.js</a>
-  &nbsp; &nbsp;
-<a href="https://nuxt.com/"><img alt="Nuxt" title="Nuxt" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nuxtjs/nuxtjs-original.svg" width="32" height="32" align="absmiddle" /> Nuxt</a>
-  &nbsp; &nbsp;
-<a href="https://mui.com/"><img alt="Material UI" title="Material UI" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/materialui/materialui-original.svg" width="32" height="32" align="absmiddle" /> Material UI</a>
-  &nbsp; &nbsp;
-<a href="https://tailwindcss.com/"><img alt="Tailwind CSS" title="Tailwind CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" align="absmiddle" /> Tailwind CSS</a>
+  <a href="https://vuejs.org/"><img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-161B22?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://nuxt.com/"><img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-161B22?style=flat-square&amp;logo=nuxt&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://mui.com/"><img alt="Material UI" src="https://img.shields.io/badge/Material%20UI-161B22?style=flat-square&amp;logo=mui&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://tailwindcss.com/"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### ⚙️ Backend
@@ -78,51 +81,54 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 APIs and services built with REST, GraphQL, and serverless functions, with clear documentation for the people using them.
 
   <p align="left">
-<a href="https://expressjs.com/"><img alt="Express" src="assets/icons/express.svg" width="32" height="32" align="absmiddle" /> Express</a>
-  &nbsp; &nbsp;
-<a href="https://dotnet.microsoft.com/"><img alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" align="absmiddle" /> .NET</a>
-  &nbsp; &nbsp;
-<a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="https://api.iconify.design/logos/aws-lambda.svg" width="32" height="32" align="absmiddle" /> AWS Lambda</a>
-  &nbsp; &nbsp;
-<a href="https://graphql.org/"><img alt="GraphQL" title="GraphQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/graphql/graphql-plain.svg" width="32" height="32" align="absmiddle" /> GraphQL</a>
-  &nbsp; &nbsp;
-<a href="https://swagger.io/"><img alt="Swagger" title="Swagger" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/swagger/swagger-original.svg" width="32" height="32" align="absmiddle" /> Swagger</a>
+  <a href="https://expressjs.com/"><img alt="Express" src="https://img.shields.io/badge/Express-161B22?style=flat-square&amp;logo=express&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://dotnet.microsoft.com/"><img alt=".NET" src="https://img.shields.io/badge/.NET-161B22?style=flat-square&amp;logo=dotnet&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=flat-square&amp;logo=awslambda&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://graphql.org/"><img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-161B22?style=flat-square&amp;logo=graphql&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://swagger.io/"><img alt="Swagger" src="https://img.shields.io/badge/Swagger-161B22?style=flat-square&amp;logo=swagger&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 💻 Operating systems
 
  <p align="left">
-  <a href="https://www.linux.org/"><img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" width="32" height="32" align="absmiddle" /> Linux</a>
-  &nbsp; &nbsp;
-<a href="https://www.ubuntu.com/"><img alt="Ubuntu" title="Ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ubuntu/ubuntu-original.svg" width="32" height="32" align="absmiddle" /> Ubuntu</a>
-  &nbsp; &nbsp;
-<a href="https://www.apple.com/mac/"><img alt="macOS" src="assets/icons/macos.svg" width="32" height="32" align="absmiddle" /> macOS</a>
-  &nbsp; &nbsp;
-<a href="https://www.microsoft.com/"><img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/windows11/windows11-original.svg" width="32" height="32" align="absmiddle" /> Windows</a>
+  <a href="https://www.linux.org/"><img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=flat-square&amp;logo=linux&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.ubuntu.com/"><img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-161B22?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.apple.com/mac/"><img alt="macOS" src="https://img.shields.io/badge/macOS-161B22?style=flat-square&amp;logo=apple&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.microsoft.com/"><img alt="Windows" src="https://img.shields.io/badge/Windows-161B22?style=flat-square&amp;logo=windows&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### ⌨️ Languages
 
  <p align="left">
-  <a href="https://www.javascript.com/"><img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" width="32" height="32" align="absmiddle" /> JavaScript</a>
-  &nbsp; &nbsp;
-<a href="https://www.python.org/"><img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="32" height="32" align="absmiddle" /> Python</a>
-  &nbsp; &nbsp;
-<a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" width="32" height="32" align="absmiddle" /> HTML5</a>
-  &nbsp; &nbsp;
-<a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" width="32" height="32" align="absmiddle" /> CSS3</a>
-  &nbsp; &nbsp;
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/"><img alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/csharp/csharp-original.svg" width="32" height="32" align="absmiddle" /> C#</a>
-  &nbsp; &nbsp;
-<a href="https://www.php.net/"><img alt="PHP" title="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/php/php-original.svg" width="32" height="32" align="absmiddle" /> PHP</a>
-  &nbsp; &nbsp;
-<a href="https://www.gnu.org/software/bash/"><img alt="Bash" title="Bash" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/bash/bash-original.svg" width="32" height="32" align="absmiddle" /> Bash</a>
-  &nbsp; &nbsp;
-<a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/powershell/powershell-original.svg" width="32" height="32" align="absmiddle" /> PowerShell</a>
-  &nbsp; &nbsp;
-<a href="https://dev.java/"><img alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/java/java-original.svg" width="32" height="32" align="absmiddle" /> Java</a>
-  &nbsp; &nbsp;
-<a href="https://en.cppreference.com/w/c.html"><img alt="C" title="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/c/c-original.svg" width="32" height="32" align="absmiddle" /> C</a>
+  <a href="https://www.javascript.com/"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&amp;logo=javascript&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat-square&amp;logo=python&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&amp;logo=html5&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&amp;logo=css&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/"><img alt="C#" src="https://img.shields.io/badge/C%23-161B22?style=flat-square&amp;logo=sharp&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.php.net/"><img alt="PHP" src="https://img.shields.io/badge/PHP-161B22?style=flat-square&amp;logo=php&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-161B22?style=flat-square&amp;logo=gnubash&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square&amp;logo=powershell&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://dev.java/"><img alt="Java" src="https://img.shields.io/badge/Java-161B22?style=flat-square&amp;logo=openjdk&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://en.cppreference.com/w/c.html"><img alt="C" src="https://img.shields.io/badge/C-161B22?style=flat-square&amp;logo=c&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### ☁️ Cloud platforms
@@ -130,39 +136,40 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
 Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined with AWS CDK.
 
  <p align="left">
-<a href="https://cloud.google.com/"><img alt="Google Cloud" title="Google Cloud" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/googlecloud/googlecloud-original.svg" width="32" height="32" align="absmiddle" /> Google Cloud</a>
+  <a href="https://cloud.google.com/"><img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-161B22?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 📈 Monitoring
 
 <p align="left">
-  <a href="https://grafana.com/"><img alt="Grafana" title="Grafana" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/grafana/grafana-original.svg" width="32" height="32" align="absmiddle" /> Grafana</a>
-  &nbsp; &nbsp;
-<a href="https://www.elastic.co/"><img alt="Elastic" title="Elastic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/elasticsearch/elasticsearch-original.svg" width="32" height="32" align="absmiddle" /> Elastic</a>
-  &nbsp; &nbsp;
-<a href="https://www.datadoghq.com/"><img alt="Datadog" title="Datadog" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/datadog/datadog-original.svg" width="32" height="32" align="absmiddle" /> Datadog</a>
+  <a href="https://grafana.com/"><img alt="Grafana" src="https://img.shields.io/badge/Grafana-161B22?style=flat-square&amp;logo=grafana&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.elastic.co/"><img alt="Elastic" src="https://img.shields.io/badge/Elastic-161B22?style=flat-square&amp;logo=elastic&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.datadoghq.com/"><img alt="Datadog" src="https://img.shields.io/badge/Datadog-161B22?style=flat-square&amp;logo=datadog&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 🗄️ Databases
 
  <p align="left">
-  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" width="32" height="32" align="absmiddle" /> PostgreSQL</a>
-  &nbsp; &nbsp;
-<a href="https://www.mongodb.com/"><img alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" width="32" height="32" align="absmiddle" /> MongoDB</a>
-  &nbsp; &nbsp;
-<a href="https://www.mysql.com/"><img alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" width="32" height="32" align="absmiddle" /> MySQL</a>
-  &nbsp; &nbsp;
-<a href="https://firebase.google.com/"><img alt="Firebase" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/firebase/firebase-original.svg" width="32" height="32" align="absmiddle" /> Firebase</a>
-  &nbsp; &nbsp;
-<a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" title="DynamoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dynamodb/dynamodb-original.svg" width="32" height="32" align="absmiddle" /> DynamoDB</a>
+  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&amp;logo=postgresql&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.mongodb.com/"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&amp;logo=mongodb&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&amp;logo=mysql&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://firebase.google.com/"><img alt="Firebase" src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&amp;logo=firebase&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-161B22?style=flat-square&amp;logo=amazondynamodb&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 📱 Mobile
 
 <p align="left">
-  <a href="https://reactnative.dev/"><img alt="React Native" title="React Native" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/reactnative/reactnative-original.svg" width="32" height="32" align="absmiddle" /> React Native</a>
-  &nbsp; &nbsp;
-<a href="https://expo.dev/"><img alt="Expo" title="Expo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/expo/expo-original.svg" width="32" height="32" align="absmiddle" /> Expo</a>
+  <a href="https://reactnative.dev/"><img alt="React Native" src="https://img.shields.io/badge/React%20Native-161B22?style=flat-square&amp;logo=react&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://expo.dev/"><img alt="Expo" src="https://img.shields.io/badge/Expo-161B22?style=flat-square&amp;logo=expo&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 🧪 Testing & build tools
@@ -170,35 +177,36 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 Tests, linting, Prettier formatting, and build tools that keep feedback fast and code consistent.
 
 <p align="left">
-  <a href="https://jestjs.io/"><img alt="Jest" title="Jest" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jest/jest-plain.svg" width="32" height="32" align="absmiddle" /> Jest</a>
-  &nbsp; &nbsp;
-<a href="https://vitest.dev/"><img alt="Vitest" title="Vitest" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vitest/vitest-original.svg" width="32" height="32" align="absmiddle" /> Vitest</a>
-  &nbsp; &nbsp;
-<a href="https://eslint.org/"><img alt="ESLint" title="ESLint" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/eslint/eslint-original.svg" width="32" height="32" align="absmiddle" /> ESLint</a>
-  &nbsp; &nbsp;
-<a href="https://vite.dev/"><img alt="Vite" title="Vite" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vitejs/vitejs-original.svg" width="32" height="32" align="absmiddle" /> Vite</a>
-  &nbsp; &nbsp;
-<a href="https://webpack.js.org/"><img alt="Webpack" title="Webpack" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/webpack/webpack-original.svg" width="32" height="32" align="absmiddle" /> Webpack</a>
+  <a href="https://jestjs.io/"><img alt="Jest" src="https://img.shields.io/badge/Jest-161B22?style=flat-square&amp;logo=jest&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://vitest.dev/"><img alt="Vitest" src="https://img.shields.io/badge/Vitest-161B22?style=flat-square&amp;logo=vitest&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://eslint.org/"><img alt="ESLint" src="https://img.shields.io/badge/ESLint-161B22?style=flat-square&amp;logo=eslint&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://vite.dev/"><img alt="Vite" src="https://img.shields.io/badge/Vite-161B22?style=flat-square&amp;logo=vite&amp;logoColor=white" height="28" /></a>
+</p>
+<p align="left">
+  <a href="https://webpack.js.org/"><img alt="Webpack" src="https://img.shields.io/badge/Webpack-161B22?style=flat-square&amp;logo=webpack&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 🧑‍💻 IDEs & editors
 
 <p align="left">
-  <a href="https://code.visualstudio.com/"><img alt="VS Code" title="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vscode/vscode-original.svg" width="32" height="32" align="absmiddle" /> VS Code</a>
-  &nbsp; &nbsp;
-<a href="https://www.jetbrains.com/"><img alt="JetBrains" title="JetBrains" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jetbrains/jetbrains-original.svg" width="32" height="32" align="absmiddle" /> JetBrains</a>
-  &nbsp; &nbsp;
-<a href="https://www.jetbrains.com/pycharm/"><img alt="PyCharm" title="PyCharm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pycharm/pycharm-original.svg" width="32" height="32" align="absmiddle" /> PyCharm</a>
-  &nbsp; &nbsp;
-<a href="https://www.jetbrains.com/webstorm/"><img alt="WebStorm" title="WebStorm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/webstorm/webstorm-original.svg" width="32" height="32" align="absmiddle" /> WebStorm</a>
+  <a href="https://code.visualstudio.com/"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-161B22?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.jetbrains.com/"><img alt="JetBrains" src="https://img.shields.io/badge/JetBrains-161B22?style=flat-square&amp;logo=jetbrains&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.jetbrains.com/pycharm/"><img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-161B22?style=flat-square&amp;logo=pycharm&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.jetbrains.com/webstorm/"><img alt="WebStorm" src="https://img.shields.io/badge/WebStorm-161B22?style=flat-square&amp;logo=webstorm&amp;logoColor=white" height="28" /></a>
 </p>
 
 ### 🤝 Collaboration & documentation
 
 <p align="left">
-  <a href="https://www.atlassian.com/software/jira"><img alt="Jira" title="Jira" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jira/jira-original.svg" width="32" height="32" align="absmiddle" /> Jira</a>
-  &nbsp; &nbsp;
-<a href="https://www.atlassian.com/software/confluence"><img alt="Confluence" title="Confluence" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/confluence/confluence-original.svg" width="32" height="32" align="absmiddle" /> Confluence</a>
+  <a href="https://www.atlassian.com/software/jira"><img alt="Jira" src="https://img.shields.io/badge/Jira-161B22?style=flat-square&amp;logo=jira&amp;logoColor=white" height="28" /></a>
+  &nbsp;
+  <a href="https://www.atlassian.com/software/confluence"><img alt="Confluence" src="https://img.shields.io/badge/Confluence-161B22?style=flat-square&amp;logo=confluence&amp;logoColor=white" height="28" /></a>
 </p>
 
 Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V.
