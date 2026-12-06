@@ -2,23 +2,23 @@
 
 ![Mor Bargig — Full Stack Engineer & Tech Lead](assets/profile-banner.svg)
 
-I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to-end products, platforms, and bots that handle the boring bits. 🌈
+I'm Mor, a full-stack engineer, tech lead, and lecturer with a DevOps mindset. I turn ideas into useful software, help teams ship, and leave the repetitive work to bots. 🤖
 
-* 🌐 **Build:** full-stack products, enterprise platforms, and bots.
-* 🚀 **Ship:** cloud infrastructure, CI/CD, and reliable development workflows.
-* 💼 **Own:** the journey from architecture to production, across teams and freelance projects.
-* 💡 **Teach:** lecturing, mentoring, code reviews, and making complex ideas click.
-* 🎓 **Background:** network administration, full-stack development, and DevOps.
+* 🌐 **Build:** web apps, backend services, and tools that solve real problems.
+* 🚀 **Deliver:** automated deployments, cloud infrastructure, and smoother development workflows.
+* 💼 **Take ownership:** from early architecture decisions to production and ongoing improvements.
+* 💡 **Teach:** practical software development through lectures, mentoring, and code reviews.
+* 🎓 **Foundation:** network administration, full-stack development, and DevOps engineering.
 
 <details open>
-  <summary>A little more about me 🤓</summary>
+  <summary>My technical toolkit 🤓</summary>
 
-* 🎓 **Languages:** JavaScript, TypeScript, Python, Bash, Java, C, PowerShell, CMD, and PHP.
-* 🌐 **Applications:** React, Vue, Nuxt, Angular, React Native, Node.js, NestJS, and .NET.
-* 📙 **Data:** MongoDB, SQL, MySQL, Firebase, and browser storage.
-* 💻 **Infrastructure:** Docker (Compose), Kubernetes, WSL, VMware, Hyper-V, Jenkins, Artifactory, Terraform, FluxCD, ArgoCD, GitHub Actions, Azure, AWS, and GCP.
+* ⌨️ **Languages I've worked with:** JavaScript, TypeScript, Python, Bash, Java, C, PowerShell, CMD, and PHP.
+* 🌐 **Web & mobile:** React, Vue, Nuxt, Angular, React Native, Node.js, NestJS, and .NET.
+* 📙 **Data & storage:** MongoDB, relational databases, Firebase, and browser storage.
+* 💻 **Cloud & infrastructure:** Docker (Compose), Kubernetes, WSL, VMware, Hyper-V, Jenkins, Artifactory, Terraform, FluxCD, ArgoCD, GitHub Actions, Azure, AWS, and GCP.
 
-### 🎓 Badges & training
+### 🎓 Certifications & training
 <p align="center">
 <a target="_blank" href="https://www.credly.com/badges/3057b2d2-9f05-45e4-b630-79e42c0407f8?source=linked_in_profile"><img alt="AWS Cloud Practitioner badge" src="https://user-images.githubusercontent.com/51287453/182693001-f2030be9-34e8-4764-8cee-91656785e2cf.png" height="88" width="88"/></a>
 <a target="_blank" href="https://www.youracclaim.com/badges/c00a5e80-f06a-4ba0-b7c3-7a6c07be0abc/linked_in_profile"><img alt="Microsoft MCSA" src="https://raw.githubusercontent.com/morbargig/morbargig/master/assets/MCSA.png" height="88" width="88"/></a>
@@ -50,14 +50,14 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
   &nbsp; · &nbsp;
   <a href="https://github.com/morbargig"><strong>⚡ Contributions & activity</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/morbargig?tab=stars"><strong>⭐ Things I find interesting</strong></a>
+  <a href="https://github.com/morbargig?tab=stars"><strong>⭐ Tools & ideas I follow</strong></a>
 </p>
 
 </details>
 
 <hr>
 <p align="center">
-  <i>Take a look at my repositories and let's build something useful!</i>
+  <i>Explore my work, say hello, and let's build something useful.</i>
 </p>
 
 <p align="center">
@@ -73,13 +73,13 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 ### 🛠️ What I bring to a team
 
-* **Full-stack development:** I build user interfaces, backend services, and data flows, taking features from an idea through to production.
-* **Architecture & modernization:** I break complex systems into manageable parts using shared libraries, monorepos, microservices, and micro-frontends.
-* **Technical leadership:** I review code, guide technical decisions, and help developers work together with clear standards and documentation.
-* **DevOps & delivery:** I connect development and infrastructure teams, automate builds and deployments, and keep environments consistent.
-* **Performance & quality:** I improve loading speed and SEO, move heavy code out of the critical path, and catch issues early with automated checks.
-* **Lecturing & mentoring:** I teach software development, break complex topics into clear examples, and guide students through practical exercises and projects. I help learners connect theory to code, develop problem-solving skills, and build confidence.
-* **Automation:** I build bots and tools that cut repetitive work and give people their time back. 🤖
+* **Full-stack development:** I connect user interfaces, APIs, and data to deliver complete features from idea to production.
+* **Architecture & modernization:** I make complex systems easier to develop and maintain with shared libraries, monorepos, microservices, and micro-frontends.
+* **Technical leadership:** I guide technical decisions, review code, and help teams work with clear standards, useful documentation, and shared ownership.
+* **DevOps & delivery:** I bridge development and infrastructure, automate builds and deployments, and keep environments consistent from local development to production.
+* **Performance & quality:** I improve page speed and SEO, load heavy features only when needed, and catch problems early with tests and automated checks.
+* **Lecturing & mentoring:** I turn complex topics into clear examples and practical exercises, helping students connect theory to working code and grow as independent problem-solvers.
+* **Automation:** I build bots and tools that handle repetitive tasks so people can focus on the interesting work. 🤖
 
 ### 🚀 CI/CD & DevOps
 
@@ -124,7 +124,7 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 ### ⚙️ Backend
 
-REST APIs, GraphQL, serverless functions, and API documentation.
+APIs and services built with REST, GraphQL, and serverless functions, with clear documentation for the people using them.
 
   <table>
 <tr>
@@ -173,7 +173,7 @@ REST APIs, GraphQL, serverless functions, and API documentation.
 
 ### ☁️ Cloud platforms
 
-AWS experience includes Lambda, DynamoDB, AppSync, and infrastructure with AWS CDK.
+Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined with AWS CDK.
 
  <table>
 <tr>
@@ -215,7 +215,7 @@ AWS experience includes Lambda, DynamoDB, AppSync, and infrastructure with AWS C
 
 ### 🧪 Testing & build tools
 
-Automated tests, linting, formatting with Prettier, and fast development builds.
+Tests, linting, Prettier formatting, and build tools that keep feedback fast and code consistent.
 
 <table>
 <tr>
@@ -227,7 +227,7 @@ Automated tests, linting, formatting with Prettier, and fast development builds.
 </tr>
 </table>
 
-### 🤝 Team tools
+### 🤝 Collaboration & documentation
 
 <table>
 <tr>
@@ -236,9 +236,9 @@ Automated tests, linting, formatting with Prettier, and fast development builds.
 </tr>
 </table>
 
-### 📫 How to reach me?
+### 📫 Let's connect
 
-  ⦿ Visit my [Website](https://morbargig.github.io/) 🌐 <br>
+  ⦿ Explore my [Website](https://morbargig.github.io/) 🌐 <br>
   ⦿ Connect with me on [LinkedIn](https://www.linkedin.com/in/mor-bargig/) 👨🏻‍💻 <br>
-  ⦿ Follow me on [Twitter](https://twitter.com/bargigmor) 🐦 <br>
-  ⦿ Shoot Me an [Email](mailto:morbargig@gmail.com) 💌 <br>
+  ⦿ Find me on [X / Twitter](https://twitter.com/bargigmor) 🐦 <br>
+  ⦿ Send me an [Email](mailto:morbargig@gmail.com) 💌 <br>
