@@ -47,7 +47,7 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 </p>
 
 <p align="center">
-<a href="https://api.whatsapp.com/send?l=en&phone=972528612379&text=Can%20we%20set%20an%20appointment?%20"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" height="32" /></a>
+<a href="mailto:morbargig@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" height="32" /></a>
 <a href="https://www.linkedin.com/in/mor-bargig/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logoColor=81B9FF" height="32" /></a>
 <a href="https://twitter.com/bargigmor"><img alt="X / Twitter" src="https://img.shields.io/badge/X%20%2F%20Twitter-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" height="32" /></a>
 <a href="https://morbargig.github.io/Angular-CV"><img alt="Resume" src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&amp;logo=readdotcv&amp;logoColor=FFFFFF" height="32" /></a>
@@ -71,43 +71,43 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://docs.gitlab.com/ee/ci/" target="_blank" >
-    <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-161B22?style=for-the-badge&amp;logo=gitlab&amp;logoColor=FC6D26" height="32" />
+    <img alt="CI/CD" title="CI/CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/gitlab/gitlab-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.docker.com/" target="_blank" >
-    <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" height="32" />
+    <img alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="48" height="48" />
   </a>
   <a href="https://kubernetes.io/" target="_blank" >
-    <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-161B22?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=326CE5" height="32" />
+    <img alt="Kubernetes" title="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg" width="48" height="48" />
   </a>
     <a href="https://docs.docker.com/compose/" target="_blank" >
-    <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" height="32" />
+    <img alt="Docker Compose" title="Docker Compose" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" width="48" height="48" />
   </a>
     <a href="https://www.jenkins.io/" target="_blank" >
-    <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&amp;logo=jenkins&amp;logoColor=D24939" height="32" />
+    <img alt="Jenkins" title="Jenkins" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/jenkins/jenkins-original.svg" width="48" height="48" />
   </a>
     <a href="https://argo-cd.readthedocs.io/" target="_blank" >
-    <img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-161B22?style=for-the-badge&amp;logo=argo&amp;logoColor=EF7B4D" height="32" />
+    <img alt="Argo CD" title="Argo CD" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/argocd/argocd-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.terraform.io/" target="_blank" >
-    <img alt="Terraform" src="https://img.shields.io/badge/Terraform-161B22?style=for-the-badge&amp;logo=terraform&amp;logoColor=844FBA" height="32" />
+    <img alt="Terraform" title="Terraform" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/terraform/terraform-original.svg" width="48" height="48" />
   </a>
     <a href="https://helm.sh/" target="_blank" >
-    <img alt="Helm" src="https://img.shields.io/badge/Helm-161B22?style=for-the-badge&amp;logo=helm&amp;logoColor=0F68AD" height="32" />
+    <img alt="Helm" title="Helm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/helm/helm-original.svg" width="48" height="48" />
   </a>
-  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" height="32" />
+  <img alt="GitOps" title="GitOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" width="48" height="48" />
  </p>
 
 ### 🌐 Frontend
 
  <p align="left">
   <a href="https://reactjs.org/" target="_blank" >
-    <img alt="React" src="https://img.shields.io/badge/React-161B22?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" height="32" />
+    <img alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" width="48" height="48" />
   </a>
   <a href="https://vuejs.org/" target="_blank" >
-    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-161B22?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=4FC08D" height="32" />
+    <img alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/vuejs/vuejs-original.svg" width="48" height="48" />
   </a>
     <a href="https://angular.dev/" target="_blank" >
-    <img alt="Angular" src="https://img.shields.io/badge/Angular-161B22?style=for-the-badge&amp;logo=angular&amp;logoColor=DD0031" height="32" />
+    <img alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/angular/angular-original.svg" width="48" height="48" />
   </a>
   </p>
 
@@ -123,16 +123,16 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
   <p align="left">
     <a href="https://nodejs.org/" target="_blank" >
-      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" height="32" />
+      <img alt="Node.js" title="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" width="48" height="48" />
     </a>
     <a href="https://expressjs.com/" target="_blank" >
       <img alt="Express" src="https://img.shields.io/badge/Express-161B22?style=for-the-badge&amp;logo=express&amp;logoColor=FFFFFF" height="32" />
     </a>
     <a href="https://nestjs.com/" target="_blank" >
-      <img alt="NestJS" src="https://img.shields.io/badge/NestJS-161B22?style=for-the-badge&amp;logo=nestjs&amp;logoColor=E0234E" height="32" />
+      <img alt="NestJS" title="NestJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nestjs/nestjs-original.svg" width="48" height="48" />
     </a>
     <a href="https://dotnet.microsoft.com/" target="_blank" >
-      <img alt=".NET" src="https://img.shields.io/badge/.NET-161B22?style=for-the-badge&amp;logo=dotnet&amp;logoColor=9A77FF" height="32" />
+      <img alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" />
     </a>
     <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html" target="_blank" >
     <img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-161B22?style=for-the-badge&amp;logo=awslambda&amp;logoColor=FF9900" height="32" />
@@ -143,16 +143,16 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
    <a href="https://www.linux.org/" target="_blank" >
-    <img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" height="32" />
+    <img alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.ubuntu.com/" target="_blank" >
-    <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=E95420" height="32" />
+    <img alt="Ubuntu" title="Ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/ubuntu/ubuntu-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.apple.com/mac/" target="_blank" >
     <img alt="macOS" src="https://img.shields.io/badge/macOS-161B22?style=for-the-badge&amp;logo=apple&amp;logoColor=FFFFFF" height="32" />
   </a>
   <a href="https://www.microsoft.com/" target="_blank" >
-    <img alt="Windows" src="https://img.shields.io/badge/Windows-161B22?style=for-the-badge&amp;logoColor=A1C9FF" height="32" />
+    <img alt="Windows" title="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/windows11/windows11-original.svg" width="48" height="48" />
   </a>
   </p>
 
@@ -160,19 +160,20 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
     <a href="https://www.javascript.com/" target="_blank" >
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" height="32" />
+    <img alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" width="48" height="48" />
   </a>
    <a href="https://www.typescriptlang.org/" target="_blank" >
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" height="32" />
+    <img alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" width="48" height="48" />
   </a>
     <a href="https://www.python.org/" target="_blank" >
-    <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&amp;logo=python&amp;logoColor=5DAAE0" height="32" />
+    <img alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" width="48" height="48" />
   </a>
    <a href="https://www.w3.org/wiki/The_web_standards_model_-_HTML_CSS_and_JavaScript" target="_blank" >
-    <img alt="HTML · CSS" src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS-161B22?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" height="32" />
+    <img alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/html5/html5-original.svg" width="48" height="48" />
+    <img alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/css3/css3-original.svg" width="48" height="48" />
   </a>
    <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" >
-    <img alt="C#" src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&amp;logoColor=AD8CFF" height="32" />
+    <img alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/csharp/csharp-original.svg" width="48" height="48" />
   </a>
 </p>
 
@@ -180,10 +181,10 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://aws.amazon.com/" target="_blank" >
-    <img alt="AWS" src="https://img.shields.io/badge/AWS-161B22?style=for-the-badge&amp;logoColor=FF9900" height="32" />
+    <img alt="AWS" title="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" />
   </a>
   <a href="https://cloud.google.com/" target="_blank" >
-    <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-161B22?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=4285F4" height="32" />
+    <img alt="Google Cloud" title="Google Cloud" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/googlecloud/googlecloud-original.svg" width="48" height="48" />
   </a>
  </p>
 
@@ -191,10 +192,10 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
 <p align="left">
   <a href="https://grafana.com/" target="_blank" >
-    <img alt="Grafana" src="https://img.shields.io/badge/Grafana-161B22?style=for-the-badge&amp;logo=grafana&amp;logoColor=F46800" height="32" />
+    <img alt="Grafana" title="Grafana" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/grafana/grafana-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.elastic.co/" target="_blank" >
-    <img alt="Elastic" src="https://img.shields.io/badge/Elastic-161B22?style=for-the-badge&amp;logo=elastic&amp;logoColor=FEC514" height="32" />
+    <img alt="Elastic" title="Elastic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/elasticsearch/elasticsearch-original.svg" width="48" height="48" />
   </a>
 </p>
 
@@ -202,19 +203,19 @@ I'm Mor, a Full Stack Engineer & Tech Lead with a DevOps mindset. I build end-to
 
  <p align="left">
   <a href="https://www.postgresql.org/" target="_blank" >
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&amp;logo=postgresql&amp;logoColor=70A5CC" height="32" />
+    <img alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" width="48" height="48" />
   </a>
   <a href="https://www.mongodb.com/" target="_blank" >
-    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&amp;logo=mongodb&amp;logoColor=47A248" height="32" />
+    <img alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" width="48" height="48" />
   </a>
     <a href="https://www.mysql.com/" target="_blank" >
-    <img alt="MySQL" src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&amp;logo=mysql&amp;logoColor=69B6DB" height="32" />
+    <img alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" width="48" height="48" />
   </a>
     <a href="https://firebase.google.com/" target="_blank" >
-    <img alt="Firebase" src="https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&amp;logo=firebase&amp;logoColor=DD2C00" height="32" />
+    <img alt="Firebase" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/firebase/firebase-original.svg" width="48" height="48" />
   </a>
     <a href="https://aws.amazon.com/dynamodb/" target="_blank" >
-    <img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-161B22?style=for-the-badge&amp;logoColor=75A9FF" height="32" />
+    <img alt="DynamoDB" title="DynamoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dynamodb/dynamodb-original.svg" width="48" height="48" />
   </a>
 </p>
 
