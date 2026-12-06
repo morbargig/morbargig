@@ -13,6 +13,7 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 * ⚡ **Performance & quality:** faster pages, better SEO, and fewer surprises through automated checks.
 * 🎓 **Lecturing & mentoring:** turning tricky topics into practical examples and confident developers.
 * 🤖 **Automation:** letting bots handle repetitive tasks so people can focus on the interesting work.
+* ✨ **AI-assisted development:** hands-on experience with ChatGPT, Cursor, and Claude Code, alongside junior-level prompt engineering skills.
 
 ### 🧰 Core development stack
 
@@ -37,6 +38,18 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 
 <details>
 <summary><b>More technologies & tools</b></summary>
+
+### ✨ AI tools & prompt engineering
+
+I use AI tools as part of my development workflow and am growing my prompt engineering skills at junior level—writing clear instructions, providing context, and refining prompts as I learn.
+
+<p align="left">
+  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-161B22?style=flat-square&amp;logo=openai&amp;logoColor=74AA9C" height="32" /></a>
+  &nbsp;
+  <a href="https://cursor.com/"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-161B22?style=flat-square&amp;logo=cursor&amp;logoColor=E6EDF3" height="32" /></a>
+  &nbsp;
+  <a href="https://claude.ai/"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-161B22?style=flat-square&amp;logo=claude&amp;logoColor=D97757" height="32" /></a>
+</p>
 
 ### 🚀 CI/CD & DevOps
 
