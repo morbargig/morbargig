@@ -252,9 +252,9 @@ Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V
   <a href="https://github.com/morbargig?tab=stars"><strong>⭐ Tools & ideas I follow</strong></a>
 </p>
 
-### 📫 Let's connect
+### 💬 Got an idea? Let's talk.
 
-Have something interesting to build, solve, or teach? Say hello.
+Whether it's building something useful, tackling a tricky problem, or sharing knowledge—I'm happy to connect. 👋
 
 <p align="center">
   <a href="https://morbargig.github.io/"><img alt="Visit my website" src="https://img.shields.io/badge/Website-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" height="32" /></a>
