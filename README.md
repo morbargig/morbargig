@@ -213,6 +213,8 @@ Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V
 
 </details>
 
+<br />
+
 <details>
 <summary><b>🎓 Certifications & training</b></summary>
 
@@ -227,8 +229,6 @@ Also worked with Azure, Terraform, FluxCD, Artifactory, WSL, VMware, and Hyper-V
 </p>
 
 </details>
-
-<br />
 
 ### 📊 GitHub activity
 
