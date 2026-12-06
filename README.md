@@ -2,21 +2,24 @@
 
 ![Mor Bargig — Full Stack Engineer & Tech Lead](assets/profile-banner.svg)
 
-I'm Mor, a full-stack engineer, tech lead, and lecturer with a DevOps mindset. I turn ideas into useful software, help teams ship, and leave the repetitive work to bots. 🤖
+I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and DevOps together to build useful software, help teams deliver, and make complex ideas easier to understand. Repetitive tasks? That's what bots are for. 🤖
 
-* 🌐 **Build:** web apps, backend services, and tools that solve real problems.
-* 🚀 **Deliver:** automated deployments, cloud infrastructure, and smoother development workflows.
-* 💼 **Take ownership:** from early architecture decisions to production and ongoing improvements.
-* 💡 **Teach:** practical software development through lectures, mentoring, and code reviews.
-* 🎓 **Foundation:** network administration, full-stack development, and DevOps engineering.
+* 🌐 **Build end to end:** web and mobile apps, APIs, and backend services.
+* 🚀 **Make delivery smoother:** automate deployments, work with cloud infrastructure, and improve development workflows.
+* 💼 **Own the full lifecycle:** from architecture and implementation to production and continuous improvement.
+* 💡 **Help people grow:** teach software development, mentor developers, and share practical feedback through code reviews.
+* 🎓 **Connect the layers:** draw on a background in networking, full-stack development, and DevOps to see how the pieces fit together.
 
 <details open>
   <summary>My technical toolkit 🤓</summary>
 
-* ⌨️ **Languages I've worked with:** JavaScript, TypeScript, Python, Bash, Java, C, PowerShell, CMD, and PHP.
-* 🌐 **Web & mobile:** React, Vue, Nuxt, Angular, React Native, Node.js, NestJS, and .NET.
+* ⌨️ **Languages & scripting:** JavaScript, TypeScript, Python, Java, C, PHP, Bash, PowerShell, and Windows command scripting.
+* 🌐 **Frontend & mobile:** Angular, React, Vue, Nuxt, and React Native.
+* ⚙️ **Backend:** Node.js, NestJS, and .NET.
 * 📙 **Data & storage:** MongoDB, relational databases, Firebase, and browser storage.
-* 💻 **Cloud & infrastructure:** Docker (Compose), Kubernetes, WSL, VMware, Hyper-V, Jenkins, Artifactory, Terraform, FluxCD, ArgoCD, GitHub Actions, Azure, AWS, and GCP.
+* ☁️ **Cloud & containers:** AWS, Azure, GCP, Docker Compose, and Kubernetes.
+* 🚀 **Infrastructure & delivery:** Terraform, Jenkins, GitHub Actions, ArgoCD, FluxCD, and Artifactory.
+* 💻 **Development environments & virtualization:** WSL, VMware, and Hyper-V.
 
 ### 🎓 Certifications & training
 <p align="center">
