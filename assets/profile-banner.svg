@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Mor Bargig — Full Stack Engineer, Tech Lead, and Lecturer</title>
-<desc id="desc">A navy developer banner with turquoise and purple accents: Build. Ship. Simplify.</desc>
+<title id="title">Mor Bargig — Full Stack Engineer, DevOps, Tech Lead, and Lecturer</title>
+<desc id="desc">A navy developer banner with turquoise and purple accents: AI &amp; prompt engineering · Junior level</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1525"/><stop offset="1" stop-color="#202047"/></linearGradient><linearGradient id="accent"><stop stop-color="#56e0ca"/><stop offset="1" stop-color="#a89bff"/></linearGradient></defs>
 <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
 <path d="M0 278H1200" stroke="url(#accent)" stroke-width="4"/>
 <g fill="none" stroke="#7883ad" opacity=".15"><path d="M780 0v60h80v60h100v80h240M860 0v35h100v65h100v50h140M760 300v-50h110v-60h110"/><circle cx="860" cy="60" r="6"/><circle cx="960" cy="120" r="6"/><circle cx="980" cy="190" r="6"/></g>
-<text x="64" y="66" fill="#56e0ca" font-family="monospace" font-size="17" letter-spacing="3">HELLO, WORLD.</text>
+<text x="64" y="66" fill="#56e0ca" font-family="monospace" font-size="17" letter-spacing="3">CODE. CLOUD. TEACH.</text>
 <text x="60" y="130" fill="#f4f6ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">Mor Bargig</text>
-<text x="64" y="174" fill="#c5cde4" font-family="Arial, sans-serif" font-size="23">Full Stack Engineer · Tech Lead · Lecturer</text>
+<text x="64" y="174" fill="#c5cde4" font-family="Arial, sans-serif" font-size="23">Full Stack · DevOps · Tech Lead · Lecturer</text>
 <text x="64" y="232" fill="#a89bff" font-family="monospace" font-size="20">Build. Ship. Simplify.</text>
 <text x="930" y="188" fill="url(#accent)" font-family="monospace" font-size="100" font-weight="700">&lt;/&gt;</text>
 </svg>
