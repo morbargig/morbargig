@@ -33,7 +33,7 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
   &nbsp;
   <a href="https://www.docker.com/"><img alt="Docker" src="assets/tech/docker.svg" height="32" /></a>
   &nbsp;
-  <a href="https://aws.amazon.com/"><img alt="AWS" src="assets/tech/aws.svg" height="32" /></a>
+  <a href="https://aws.amazon.com/"><img alt="AWS" src="assets/tech/aws-v2.svg" height="32" /></a>
 </p>
 
 <details>
@@ -44,11 +44,11 @@ I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and
 I use AI tools as part of my development workflow and am growing my prompt engineering skills at junior level—writing clear instructions, providing context, and refining prompts as I learn.
 
 <p align="left">
-  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="assets/tech/chatgpt.svg" height="32" /></a>
+  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="assets/tech/chatgpt-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://cursor.com/"><img alt="Cursor" src="assets/tech/cursor.svg" height="32" /></a>
+  <a href="https://cursor.com/"><img alt="Cursor" src="assets/tech/cursor-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://claude.ai/"><img alt="Claude Code" src="assets/tech/claude-code.svg" height="32" /></a>
+  <a href="https://claude.ai/"><img alt="Claude Code" src="assets/tech/claude-code-v2.svg" height="32" /></a>
 </p>
 
 ### 🚀 CI/CD & DevOps
@@ -74,13 +74,13 @@ I use AI tools as part of my development workflow and am growing my prompt engin
 <p align="left">
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="assets/tech/github-actions.svg" height="32" /></a>
   &nbsp;
-  <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="assets/tech/azure-devops.svg" height="32" /></a>
+  <a href="https://azure.microsoft.com/products/devops"><img alt="Azure DevOps" src="assets/tech/azure-devops-v2.svg" height="32" /></a>
 </p>
 
 <p align="left">
-  <a href="https://fluxcd.io/"><img alt="FluxCD" src="assets/tech/fluxcd.svg" height="32" /></a>
+  <a href="https://fluxcd.io/"><img alt="FluxCD" src="assets/tech/fluxcd-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://jfrog.com/artifactory/"><img alt="Artifactory" src="assets/tech/artifactory.svg" height="32" /></a>
+  <a href="https://jfrog.com/artifactory/"><img alt="Artifactory" src="assets/tech/artifactory-v2.svg" height="32" /></a>
 </p>
 
 ### 🌐 Frontend
@@ -104,7 +104,7 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://dotnet.microsoft.com/"><img alt=".NET" src="assets/tech/net.svg" height="32" /></a>
   &nbsp;
-  <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="assets/tech/aws-lambda.svg" height="32" /></a>
+  <a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"><img alt="AWS Lambda" src="assets/tech/aws-lambda-v2.svg" height="32" /></a>
   &nbsp;
   <a href="https://graphql.org/"><img alt="GraphQL" src="assets/tech/graphql.svg" height="32" /></a>
 </p>
@@ -121,15 +121,15 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://www.apple.com/mac/"><img alt="macOS" src="assets/tech/macos.svg" height="32" /></a>
   &nbsp;
-  <a href="https://www.microsoft.com/"><img alt="Windows" src="assets/tech/windows.svg" height="32" /></a>
+  <a href="https://www.microsoft.com/"><img alt="Windows" src="assets/tech/windows-v2.svg" height="32" /></a>
 </p>
 
 <p align="left">
-  <a href="https://learn.microsoft.com/windows/wsl/"><img alt="WSL" src="assets/tech/wsl.svg" height="32" /></a>
+  <a href="https://learn.microsoft.com/windows/wsl/"><img alt="WSL" src="assets/tech/wsl-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://www.vmware.com/"><img alt="VMware" src="assets/tech/vmware.svg" height="32" /></a>
+  <a href="https://www.vmware.com/"><img alt="VMware" src="assets/tech/vmware-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://learn.microsoft.com/windows-server/virtualization/hyper-v/"><img alt="Hyper-V" src="assets/tech/hyper-v.svg" height="32" /></a>
+  <a href="https://learn.microsoft.com/windows-server/virtualization/hyper-v/"><img alt="Hyper-V" src="assets/tech/hyper-v-v2.svg" height="32" /></a>
 </p>
 
 ### ⌨️ Languages
@@ -150,7 +150,7 @@ APIs and services built with REST, GraphQL, and serverless functions, with clear
   &nbsp;
   <a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="assets/tech/bash.svg" height="32" /></a>
   &nbsp;
-  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="assets/tech/powershell.svg" height="32" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="assets/tech/powershell-v2.svg" height="32" /></a>
 </p>
 <p align="left">
   <a href="https://dev.java/"><img alt="Java" src="assets/tech/java.svg" height="32" /></a>
@@ -167,11 +167,11 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
 </p>
 
 <p align="left">
-  <a href="https://azure.microsoft.com/"><img alt="Azure" src="assets/tech/azure.svg" height="32" /></a>
+  <a href="https://azure.microsoft.com/"><img alt="Azure" src="assets/tech/azure-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://aws.amazon.com/appsync/"><img alt="AWS AppSync" src="assets/tech/aws-appsync.svg" height="32" /></a>
+  <a href="https://aws.amazon.com/appsync/"><img alt="AWS AppSync" src="assets/tech/aws-appsync-v2.svg" height="32" /></a>
   &nbsp;
-  <a href="https://aws.amazon.com/cdk/"><img alt="AWS CDK" src="assets/tech/aws-cdk.svg" height="32" /></a>
+  <a href="https://aws.amazon.com/cdk/"><img alt="AWS CDK" src="assets/tech/aws-cdk-v2.svg" height="32" /></a>
 </p>
 
 ### 📈 Monitoring
@@ -196,7 +196,7 @@ Hands-on AWS work includes Lambda, DynamoDB, AppSync, and infrastructure defined
   <a href="https://firebase.google.com/"><img alt="Firebase" src="assets/tech/firebase.svg" height="32" /></a>
 </p>
 <p align="left">
-  <a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" src="assets/tech/dynamodb.svg" height="32" /></a>
+  <a href="https://aws.amazon.com/dynamodb/"><img alt="DynamoDB" src="assets/tech/dynamodb-v2.svg" height="32" /></a>
 </p>
 
 ### 📱 Mobile
@@ -225,13 +225,13 @@ Tests, linting, Prettier formatting, and build tools that keep feedback fast and
 </p>
 
 <p align="left">
-  <a href="https://prettier.io/"><img alt="Prettier" src="assets/tech/prettier.svg" height="32" /></a>
+  <a href="https://prettier.io/"><img alt="Prettier" src="assets/tech/prettier-v2.svg" height="32" /></a>
 </p>
 
 ### 🧑‍💻 IDEs & editors
 
 <p align="left">
-  <a href="https://code.visualstudio.com/"><img alt="VS Code" src="assets/tech/vs-code.svg" height="32" /></a>
+  <a href="https://code.visualstudio.com/"><img alt="VS Code" src="assets/tech/vs-code-v2.svg" height="32" /></a>
   &nbsp;
   <a href="https://www.jetbrains.com/"><img alt="JetBrains" src="assets/tech/jetbrains.svg" height="32" /></a>
   &nbsp;
