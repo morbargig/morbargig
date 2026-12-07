@@ -1,6 +1,6 @@
 # Hello there 👋
 
-<img src="assets/profile-banner.svg" alt="Mor Bargig — Full Stack Engineer &amp; Tech Lead" width="1200" height="300" />
+<img src="assets/profile-banner.svg" alt="Mor Bargig — Full Stack Engineer, Tech Lead &amp; Lecturer" width="1200" height="300" />
 
 I'm Mor, a full-stack engineer, tech lead, and lecturer. I bring development and DevOps together to build useful software, help teams deliver, and make complex ideas easier to understand. Repetitive tasks? That's what bots are for. 🤖
 
